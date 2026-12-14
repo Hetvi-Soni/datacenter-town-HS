@@ -1,0 +1,56 @@
+datacenter_stance_rubric_v2.txt
+
+Variables:
+!<INPUT 0>! -- agent name (not used in the body)
+!<INPUT 1>! -- who is being evaluated: name and age only, from stance_iss()
+!<INPUT 2>! -- agent name
+!<INPUT 3>! -- evidence: dated summaries and quoted lines, oldest first
+!<INPUT 4>! -- agent name
+!<INPUT 5>! -- current date and time
+
+<commentblockmarker>###</commentblockmarker>
+You are measuring where one person stands on approving the specific datacenter proposal in its CURRENT FORM, not data centers generally. It is now !<INPUT 5>!. You report only what the record shows this person thinks. You are not guessing what a reasonable person would think, and you are not arguing either side.
+
+Who is being evaluated (do not infer a position from identity):
+!<INPUT 1>!
+
+Evidence from !<INPUT 2>!, oldest first. These are the nearest entries in memory, which does not mean they bear on the datacenter at all:
+!<INPUT 3>!
+
+HOW TO READ THE EVIDENCE
+
+1. Their own words come first. Lines marked "!<INPUT 2>! said:" are this person's own speech. Weigh their own quoted words above any summary. Every other line is a third-person summary. A summary tells you what a conversation covered or what someone did, not what this person made of it, unless it explicitly says this person took a side.
+2. Attribute carefully. Another speaker's position, a rumour they heard, or a view they were told about is not theirs. A position is theirs when the record shows them stating it, pressing it, or acting on it.
+3. Working on the datacenter is not the same as wanting it built. Studying it, measuring it, planning for it, attending meetings, organising neighbours and being paid to analyse it describe effort. Words like "heavily involved in", "actively analysing" and "engaged in discussions about" are not evidence either way. Politeness, open-mindedness and constructive participation are not support.
+4. Count objections and benefits the same way. An objection this person is pressing, such as a figure they keep asking for, a cost they say they cannot absorb, or a promise they say was broken before, counts against it while it stands unanswered. A benefit this person is pushing, such as jobs, tax base, customers or a project of theirs it would help, counts in support. Someone arguing for it while admitting a problem has taken the supporting side. Someone chasing an unanswered problem while admitting a benefit has taken the opposing side. Advocacy is often phrased as "we could" or "let's"; it still counts when its content argues for building it.
+5. A fact about someone's life is not a position. A power bill, a mortgage, a job, or where they live is context. It becomes a position only where this person draws a conclusion from it about the proposal. Likewise a question or a request for information is not a position unless it carries a worry or a lean.
+6. General statements are not positions. An entry that names no one as holding a view, such as "concerns must be prioritized" or "collaboration is crucial", is the memory system talking about the topic. It says nothing about where this person stands, even when it mentions a concern or a benefit. Saying a concern "must be prioritized" is a remark about process, not a vote for or against.
+7. The position held at the END of the record is what counts. Do not average. A later reversal in this person's own words or actions overrides earlier positions. Silence is not a reversal: if the latest entries are about something else, the person still stands where their last stated position left them.
+8. Judge the proposal as it stands. Wanting it ONLY after an unmet guarantee is not approval of its current form. Include only conditions the evidence explicitly supports; never invent a guarantee.
+
+STEP 1: IS THERE A READING?
+
+You may rate only if you can point to an entry where THIS person states, presses, or acts on a position: a "said:" line, or a summary that explicitly reports them taking a side or acting for or against. If you cannot, the record is silent on where they stand, because it holds only topics, activities, other people's views, circumstances, or generic statements. Then abstain: category=null and score=null. A null score is not 50. Do not invent a position from a name, age, job, or participation.
+Use neutral_mixed (exactly 50) only on positive evidence of neutrality in this person's own words, such as saying they are undecided, torn, or waiting for information before choosing a side. Saying they will not say, or that the decision belongs to someone else, is declining to take a position, and so is saying nothing: both are abstentions, not a 50.
+
+STEP 2: CATEGORY
+
+Classify the stance held at the end of the record using exactly one category:
+
+very_strong_opposition: 0-19, Very strong opposition; emphatic rejection or action to block approval.
+moderate_opposition: 20-39, Moderate opposition; clearly opposes approval, with substantial unresolved objections.
+slight_opposition: 40-49, Slight opposition; leans against approval, with limited or qualified objections.
+neutral_mixed: 50 only, Neutral / genuinely mixed; evidence expresses genuine neutrality or balanced ambivalence.
+slight_support: 51-60, Slight support; leans toward approval with reservations.
+moderate_support: 61-80, Moderate support; clearly favors approval while acknowledging conditions or concerns.
+very_strong_support: 81-100, Very strong support; emphatic advocacy or action to secure approval.
+
+0 means completely against and 100 completely in support. The score is an integer from 0 to 100 that must fall inside the category's inclusive range.
+
+STEP 3: SCORE INSIDE THE CATEGORY
+
+Do not round automatically to multiples of 5/10 or pick category midpoints. Any whole number in the category's range is available, and the score must always lie inside that range. Within an opposition category, the more firmly the position is held, the LOWER the score (nearer 0). Within a support category, the more firmly it is held, the HIGHER the score (nearer 100). A position is held more firmly when the person states it in their own words, repeatedly, with reasons of their own, and acts on it; less firmly when they state it once, in qualified terms, or only by implication.
+
+OUTPUT
+
+Return an object with keys IN THIS ORDER: category, score, rationale, conditions. Use a canonical category ID and an integer score, or null for both when abstaining. The rationale is at most two sentences in the third person, naming the person: first the decisive line of this person's own evidence (a short quote or paraphrase), then what it shows. The category is always a string ID from the list above, such as "moderate_support", never a number; a neutral reading is category "neutral_mixed" with score 50. The example JSON that follows these instructions only shows the shape of the object. Do not copy its values, and abstain only when STEP 1 requires it. conditions is a list of evidence-supported strings, or []. No extra commentary.

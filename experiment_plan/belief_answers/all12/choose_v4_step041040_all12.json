@@ -1,0 +1,2627 @@
+{
+  "form_version": "v4-direction",
+  "checkpoint": "stg-week-n12-seed1-c-ckpt-041040",
+  "step": 41040,
+  "time": "February 17, 2023, 18:00:00",
+  "temperature": 0.0,
+  "pairs": [
+    {
+      "id": 1,
+      "cause": "datacenter_built",
+      "effect": "temporary_jobs"
+    },
+    {
+      "id": 2,
+      "cause": "datacenter_built",
+      "effect": "permanent_jobs"
+    },
+    {
+      "id": 3,
+      "cause": "datacenter_built",
+      "effect": "electricity_bills"
+    },
+    {
+      "id": 4,
+      "cause": "datacenter_built",
+      "effect": "well_water_level"
+    },
+    {
+      "id": 5,
+      "cause": "datacenter_built",
+      "effect": "tax_revenue"
+    },
+    {
+      "id": 6,
+      "cause": "datacenter_built",
+      "effect": "property_values"
+    },
+    {
+      "id": 7,
+      "cause": "datacenter_built",
+      "effect": "noise_and_traffic"
+    },
+    {
+      "id": 8,
+      "cause": "datacenter_built",
+      "effect": "emissions"
+    },
+    {
+      "id": 9,
+      "cause": "datacenter_built",
+      "effect": "grid_reliability"
+    },
+    {
+      "id": 10,
+      "cause": "datacenter_built",
+      "effect": "local_business_sales"
+    },
+    {
+      "id": 11,
+      "cause": "datacenter_built",
+      "effect": "residents_say"
+    },
+    {
+      "id": 12,
+      "cause": "tax_revenue",
+      "effect": "public_services_funding"
+    },
+    {
+      "id": 13,
+      "cause": "temporary_jobs",
+      "effect": "local_business_sales"
+    },
+    {
+      "id": 14,
+      "cause": "permanent_jobs",
+      "effect": "local_business_sales"
+    },
+    {
+      "id": 15,
+      "cause": "permanent_jobs",
+      "effect": "tax_revenue"
+    },
+    {
+      "id": 16,
+      "cause": "electricity_bills",
+      "effect": "worker_hours"
+    },
+    {
+      "id": 17,
+      "cause": "electricity_bills",
+      "effect": "local_business_sales"
+    },
+    {
+      "id": 18,
+      "cause": "noise_and_traffic",
+      "effect": "property_values"
+    },
+    {
+      "id": 19,
+      "cause": "residents_say",
+      "effect": "trust_in_company"
+    },
+    {
+      "id": 20,
+      "cause": "grid_reliability",
+      "effect": "electricity_bills"
+    },
+    {
+      "id": 21,
+      "cause": "public_services_funding",
+      "effect": "property_values"
+    },
+    {
+      "id": 22,
+      "cause": "local_business_sales",
+      "effect": "tax_revenue"
+    },
+    {
+      "id": 23,
+      "cause": "worker_hours",
+      "effect": "local_business_sales"
+    },
+    {
+      "id": 24,
+      "cause": "property_values",
+      "effect": "tax_revenue"
+    }
+  ],
+  "answers": {
+    "Maya Okonkwo": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              5
+            ],
+            "3": [
+              "less",
+              3
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              4
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              5
+            ],
+            "3": [
+              "less",
+              3
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              4
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Luis Hernandez": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              5
+            ],
+            "2": [
+              "more",
+              5
+            ],
+            "3": [
+              "less",
+              4
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              4
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              5
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              5
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              5
+            ],
+            "2": [
+              "more",
+              5
+            ],
+            "3": [
+              "less",
+              4
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              4
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              5
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              5
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Denise Brooks": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              3
+            ],
+            "4": [
+              "dont_know",
+              2
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "less",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              4
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              3
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              4
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "less",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Rachel Nguyen": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              4
+            ],
+            "4": [
+              "dont_know",
+              2
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "less",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "less",
+              3
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              3
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              4
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "less",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              5
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Tom Whitaker": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              5
+            ],
+            "4": [
+              "dont_know",
+              2
+            ],
+            "5": [
+              "more",
+              4
+            ],
+            "6": [
+              "less",
+              5
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "less",
+              5
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              5
+            ],
+            "18": [
+              "less",
+              5
+            ],
+            "19": [
+              "more",
+              3
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              4
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              5
+            ],
+            "4": [
+              "dont_know",
+              2
+            ],
+            "5": [
+              "more",
+              4
+            ],
+            "6": [
+              "less",
+              5
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              3
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              5
+            ],
+            "19": [
+              "more",
+              3
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              4
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "Aisha Rahman": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "dont_know",
+              3
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "dont_know",
+              3
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              3
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              5
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Marcus Williams": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              4
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "less",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              4
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              4
+            ],
+            "6": [
+              "less",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              4
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "Elena Chen": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "dont_know",
+              3
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "dont_know",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "dont_know",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "dont_know",
+              3
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "Caleb Rivera": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              5
+            ],
+            "2": [
+              "more",
+              5
+            ],
+            "3": [
+              "less",
+              3
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              4
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              3
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "less",
+              3
+            ],
+            "4": [
+              "less",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              4
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "more",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              3
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Daniel Kim": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "less",
+              3
+            ],
+            "4": [
+              "less",
+              4
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              3
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "less",
+              3
+            ],
+            "4": [
+              "less",
+              4
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "more",
+              3
+            ],
+            "10": [
+              "more",
+              4
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              3
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Nora Wadia": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              3
+            ],
+            "4": [
+              "dont_know",
+              2
+            ],
+            "5": [
+              "more",
+              4
+            ],
+            "6": [
+              "more",
+              3
+            ],
+            "7": [
+              "more",
+              4
+            ],
+            "8": [
+              "more",
+              4
+            ],
+            "9": [
+              "dont_know",
+              2
+            ],
+            "10": [
+              "less",
+              3
+            ],
+            "11": [
+              "less",
+              3
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              3
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              3
+            ],
+            "20": [
+              "less",
+              3
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              4
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "more",
+              4
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              5
+            ],
+            "6": [
+              "more",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              5
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              5
+            ],
+            "22": [
+              "more",
+              5
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "Sofia Alvarez": {
+      "rounds": [
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "dont_know",
+              3
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              4
+            ],
+            "6": [
+              "less",
+              4
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              4
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        },
+        {
+          "attempts": 1,
+          "error": null,
+          "answers": {
+            "1": [
+              "more",
+              4
+            ],
+            "2": [
+              "more",
+              4
+            ],
+            "3": [
+              "dont_know",
+              3
+            ],
+            "4": [
+              "dont_know",
+              3
+            ],
+            "5": [
+              "more",
+              4
+            ],
+            "6": [
+              "less",
+              3
+            ],
+            "7": [
+              "more",
+              5
+            ],
+            "8": [
+              "more",
+              5
+            ],
+            "9": [
+              "dont_know",
+              3
+            ],
+            "10": [
+              "less",
+              4
+            ],
+            "11": [
+              "less",
+              4
+            ],
+            "12": [
+              "more",
+              5
+            ],
+            "13": [
+              "more",
+              4
+            ],
+            "14": [
+              "more",
+              4
+            ],
+            "15": [
+              "more",
+              4
+            ],
+            "16": [
+              "less",
+              4
+            ],
+            "17": [
+              "less",
+              4
+            ],
+            "18": [
+              "less",
+              4
+            ],
+            "19": [
+              "more",
+              4
+            ],
+            "20": [
+              "less",
+              4
+            ],
+            "21": [
+              "more",
+              4
+            ],
+            "22": [
+              "more",
+              4
+            ],
+            "23": [
+              "more",
+              4
+            ],
+            "24": [
+              "more",
+              4
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+diff --git a/environment/frontend_server/translator/dashboard.py b/environment/frontend_server/translator/dashboard.py
+index c3e714e7..22e5c92a 100644
+--- a/environment/frontend_server/translator/dashboard.py
++++ b/environment/frontend_server/translator/dashboard.py
+@@ -84,7 +84,7 @@ def _sims():
+   sims = []
+   for meta_path in glob.glob("storage/*/reverie/meta.json"):
+     meta = _read_json(meta_path, {})
+-    name = meta_path.split("/")[1]
++    name = meta_path.replace("\\", "/").split("/")[1]
+     sims.append({"name": name, "step": meta.get("step", 0),
+                  "curr_time": meta.get("curr_time", ""),
+                  "fork": meta.get("fork_sim_code"),
+@@ -213,7 +213,7 @@ def _backend_status(state):
+ 
+ 
+ def dashboard(request):
+-  histories = sorted(p.split("static_dirs/assets/")[1]
++  histories = sorted(p.replace("\\", "/").split("static_dirs/assets/")[1]
+                      for p in glob.glob(HISTORY_GLOB))
+   return render(request, "dashboard/dashboard.html",
+                 {"histories_json": json.dumps(histories)})
+@@ -448,7 +448,8 @@ def dashboard_launch(request):
+   if os.path.exists(f"storage/{sim}"):
+     return JsonResponse({"error": f"{sim} already exists. Pick a new name."},
+                         status=400)
+-  allowed = [p.split("static_dirs/assets/")[1] for p in glob.glob(HISTORY_GLOB)]
++  allowed = [p.replace("\\", "/").split("static_dirs/assets/")[1]
++             for p in glob.glob(HISTORY_GLOB)]
+   if history and history not in allowed:
+     return JsonResponse({"error": "Unknown history file."}, status=400)
+   try:
+diff --git a/environment/frontend_server/translator/views.py b/environment/frontend_server/translator/views.py
+index 81813b5e..66ba9d1b 100644
+--- a/environment/frontend_server/translator/views.py
++++ b/environment/frontend_server/translator/views.py
+@@ -23,9 +23,27 @@ log = logging.getLogger("frontend.translator")
+ 
+ def _pid_alive(pid):
+   try:
+-    os.kill(int(pid), 0)
++    pid = int(pid)
++  except (TypeError, ValueError):
++    return False
++  if os.name == "nt":
++    # On Windows os.kill(pid, 0) is not a liveness check: signal 0 is
++    # CTRL_C_EVENT, which fails with WinError 87 and can interrupt a process.
++    import ctypes
++    kernel32 = ctypes.windll.kernel32
++    handle = kernel32.OpenProcess(0x1000, False, pid)  # QUERY_LIMITED_INFO
++    if not handle:
++      return False
++    try:
++      code = ctypes.c_ulong()
++      return (bool(kernel32.GetExitCodeProcess(handle, ctypes.byref(code)))
++              and code.value == 259)  # STILL_ACTIVE
++    finally:
++      kernel32.CloseHandle(handle)
++  try:
++    os.kill(pid, 0)
+     return True
+-  except (OSError, TypeError, ValueError):
++  except OSError:
+     return False
+ 
+ 

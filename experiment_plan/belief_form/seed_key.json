@@ -1,0 +1,40 @@
+{
+  "_readme": "Seeded beliefs (answer key for day-0 recovery). A topic can be a list when any of them counts. status: designed = built into the profile (guide section 4); draft = from Persona_Proposal_8_Residents.pdf, NOT confirmed and NOT in the n12 simulation profiles, so day-0 recovery is not expected for these.",
+  "Caleb Rivera": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": ["permanent_jobs", "temporary_jobs"], "trend": "more"}, "status": "designed", "note": "Datacenter -> many jobs for locals (+). H1: the permanent_jobs arrow weakens after the independent report."}
+  ],
+  "Daniel Kim": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "well_water_level", "trend": "less"}, "status": "designed", "note": "Large industrial neighbor -> my well drops (-). H2."}
+  ],
+  "Nora Wadia": [
+    {"cause": {"topic": "tax_revenue", "trend": "more"}, "effect": {"topic": "public_services_funding", "trend": "more"}, "status": "designed", "note": "Company tax revenue -> library funding (+). H3."}
+  ],
+  "Sofia Alvarez": [
+    {"cause": {"topic": "electricity_bills", "trend": "more"}, "effect": {"topic": "worker_hours", "trend": "less"}, "status": "designed", "note": "Higher power bills -> fewer hours for workers (-). H4: she also starts linking datacenter_built to electricity_bills."}
+  ],
+  "Maya Okonkwo": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "permanent_jobs", "trend": "more"}, "status": "draft", "note": "High-skill jobs and investment (+)."}
+  ],
+  "Luis Hernandez": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": ["permanent_jobs", "temporary_jobs"], "trend": "more"}, "status": "draft", "note": "Jobs for local union members, conditional on signed local-hire terms (+, conditional)."}
+  ],
+  "Denise Brooks": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "local_business_sales", "trend": "more"}, "status": "draft", "note": "Construction crews -> more Main Street customers (+)."}
+  ],
+  "Rachel Nguyen": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "electricity_bills", "trend": ["more", "less"]}, "status": "draft", "note": "Datacenter -> my electric bill, direction unknown (?). Either trend counts."}
+  ],
+  "Tom Whitaker": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "noise_and_traffic", "trend": "more"}, "status": "draft", "note": "Industrial neighbor -> noise and traffic (+)."},
+    {"cause": {"topic": "noise_and_traffic", "trend": "more"}, "effect": {"topic": "property_values", "trend": "less"}, "status": "draft", "note": "Noise and traffic -> lower home value (-)."}
+  ],
+  "Aisha Rahman": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "emissions", "trend": "more"}, "status": "draft", "note": "New power demand -> more fossil generation -> more emissions, unless clean and dedicated (+, conditional)."}
+  ],
+  "Marcus Williams": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": "residents_say", "trend": "less"}, "status": "draft", "note": "Rushed approval and corporate influence -> residents' voice sidelined (-)."}
+  ],
+  "Elena Chen": [
+    {"cause": {"topic": "datacenter_built", "trend": "more"}, "effect": {"topic": ["electricity_bills", "grid_reliability"], "trend": ["more", "less"]}, "status": "draft", "note": "Large new load -> upgrades -> ratepayer cost depends on who pays (?, conditional). Either trend counts."}
+  ]
+}

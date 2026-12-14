@@ -1,0 +1,208 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run report: prod-long-2day-c</title><style>
+body{font-family:Segoe UI,Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 16px;color:#1a1a1a;line-height:1.5;background:#fff}
+h1{font-size:26px;margin-bottom:4px} h2{font-size:19px;margin-top:34px;border-bottom:2px solid #1f4e79;padding-bottom:4px;color:#1f4e79}
+.sub{color:#555;margin-top:0} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}
+th,td{border:1px solid #ccc;padding:6px 9px;text-align:left;vertical-align:top} th{background:#eef3f8}
+.box{background:#f6f8fa;border-left:4px solid #1f4e79;padding:10px 14px;margin:12px 0}
+.warn{background:#fff7e6;border-left:4px solid #d98200;padding:10px 14px;margin:12px 0}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:13px} li{margin:3px 0}
+</style></head><body>
+<h1>Run report: prod-long-2day-c</h1>
+<p class="sub">Datacenter Town, 8 residents with lengthened persona text, 2 game days, <code>gpt-4.1-mini</code>. Finished Nov 1, 2026, 5:38 PM. Numbers are read from the run's own files; anything estimated is marked.</p>
+
+<div class="box"><b>In one paragraph.</b> The run completed 2 game days (17,278 steps) with no model errors, for about <b>$1.79</b>. It worked mechanically, but it is <b>not yet a usable result</b>: only <b>6 conversations</b> happened in 2 days (none on day 2), <b>83% of stance readings were gaps</b>, and four of eight residents have 3 or fewer usable readings. There is no control run, so no effect of the longer text can be claimed.</div>
+
+<h2>1. Setup</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Starting point</td><td><code>base_the_ville_datacenter_n8_private_long</code>: 8 residents, 50 fields each, six fields lengthened (<code>learned, currently, daily_plan_req, stake, values, persuadability</code>): 1,383 to 2,952 words, +113%. No new fields. The added family and life details are invented placeholders.</td></tr>
+<tr><td>Model</td><td><code>gpt-4.1-mini</code> for chat and for the stance probe; <code>text-embedding-3-small</code> for embeddings. Run mode: production.</td></tr>
+<tr><td>Seed memories</td><td><code>agent_history_init_datacenter_n8_private.csv</code> (one row per resident, loaded once before step 0). No whispers or events were injected during the run.</td></tr>
+<tr><td>Length</td><td>17,278 steps (1 step = 10 game seconds), Feb 13 00:00 to Feb 14 23:59. That is 2 steps short of exactly 2 days.</td></tr>
+<tr><td>Settings</td><td>Auto-save every 360 steps (1 game hour); stance read every 360 steps; spending cap $8.00 (never reached).</td></tr>
+<tr><td>Stance scoring</td><td>0 to 100 (0 opposed, 50 mixed, 100 support), rubric v1. The v2 prompt from the stance-prompt test kit was not switched on.</td></tr>
+</table>
+
+<h2>2. How the run was built (lineage)</h2>
+<table>
+<tr><th>Run</th><th>When</th><th>What happened</th><th>Cost</th></tr>
+<tr><td>prod-long-test1</td><td>Oct 30, 6:18 PM</td><td>Crashed at step 0: the model answered a location as <code>{main room}</code> and the code looked up <code>{main room</code> (KeyError).</td><td>$0.105</td></tr>
+<tr><td>prod-long-test2</td><td>Oct 30, 8:17 PM</td><td>100-step test after the brace fix. Passed, 0 errors. Saved at step 100.</td><td>$0.231</td></tr>
+<tr><td>prod-long-2day</td><td>Oct 31, 8:54 AM</td><td>Seeded, then ran to about step 2,406 and crashed at 9:08 on a Windows file lock saving <code>state.json</code>. Last autosave: step 2,160.</td><td>$0.230</td></tr>
+<tr><td>prod-long-2day-b</td><td>Nov 1, 11:55 AM</td><td>Continued from 2,160. Crashed at step 2,335 on a file lock renaming a movement file. Discarded.</td><td>none recorded</td></tr>
+<tr><td><b>prod-long-2day-c</b></td><td>Nov 1, 3:54 PM</td><td>Continued from 2,160 with the retry fixes. Ran to step 17,278 in 1 h 44 min, 0 errors.</td><td><b>$1.559</b></td></tr>
+</table>
+<p>The experiment itself is <code>prod-long-2day</code> (steps 0 to 2,160) followed by <code>prod-long-2day-c</code> (2,160 to 17,278). Cost of that dataset: <b>$1.79</b>. The two earlier tests cost about $0.34.</p>
+
+<h2>3. Cost and usage (prod-long-2day-c only)</h2>
+<table>
+<tr><th>Calls</th><th>Chat / embedding</th><th>Errors</th><th>Input tokens</th><th>Cached</th><th>Output tokens</th><th>Cost</th></tr>
+<tr><td>5,736</td><td>4,866 / 870</td><td>0</td><td>2,887,933</td><td>558,848</td><td>364,431</td><td>$1.559</td></tr>
+</table>
+<p>Speed was about 145 steps a minute, against about 28 in the earlier 5-day <code>gpt-4o-mini</code> run, and cost about $0.037 per game hour. My pre-run estimate of $8 to $12 was too high. The likely reason it was cheap and quick is that little happened (section 5), which I have not confirmed.</p>
+
+<h2>4. Stance graph</h2>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" style="width:100%;height:auto" font-family="Segoe UI, Arial, sans-serif">
+<rect style="width:100%;height:auto" fill="#ffffff"/>
+<text x="70" y="28" font-size="18" font-weight="600" fill="#1a1a1a">Where each resident stands on the datacenter: prod-long-2day-c</text>
+<text x="70" y="48" font-size="12" fill="#555">Stance 0 (opposed) to 100 (support), read every 360 steps (1 game hour), model gpt-4.1-mini, prompt rubric v1. 64 of 376 readings had a usable score; the rest are gaps.</text>
+<line x1="70" x2="910" y1="490.0" y2="490.0" stroke="#e3e3e3"/>
+<text x="62" y="494.0" font-size="11" text-anchor="end" fill="#555">0 opposed</text>
+<line x1="70" x2="910" y1="385.0" y2="385.0" stroke="#e3e3e3"/>
+<text x="62" y="389.0" font-size="11" text-anchor="end" fill="#555">25</text>
+<line x1="70" x2="910" y1="280.0" y2="280.0" stroke="#e3e3e3"/>
+<text x="62" y="284.0" font-size="11" text-anchor="end" fill="#555">50 mixed</text>
+<line x1="70" x2="910" y1="175.0" y2="175.0" stroke="#e3e3e3"/>
+<text x="62" y="179.0" font-size="11" text-anchor="end" fill="#555">75</text>
+<line x1="70" x2="910" y1="70.0" y2="70.0" stroke="#e3e3e3"/>
+<text x="62" y="74.0" font-size="11" text-anchor="end" fill="#555">100 support</text>
+<line x1="70.0" x2="70.0" y1="70" y2="490" stroke="#bbb"/>
+<text x="70.0" y="508" font-size="11" text-anchor="middle" fill="#555">00:00</text>
+<text x="70.0" y="526" font-size="12" font-weight="600" text-anchor="middle" fill="#333">Feb 13</text>
+<line x1="175.0" x2="175.0" y1="70" y2="490" stroke="#f0f0f0"/>
+<text x="175.0" y="508" font-size="11" text-anchor="middle" fill="#555">06:00</text>
+<line x1="280.0" x2="280.0" y1="70" y2="490" stroke="#f0f0f0"/>
+<text x="280.0" y="508" font-size="11" text-anchor="middle" fill="#555">12:00</text>
+<line x1="385.0" x2="385.0" y1="70" y2="490" stroke="#f0f0f0"/>
+<text x="385.0" y="508" font-size="11" text-anchor="middle" fill="#555">18:00</text>
+<line x1="490.0" x2="490.0" y1="70" y2="490" stroke="#bbb"/>
+<text x="490.0" y="508" font-size="11" text-anchor="middle" fill="#555">00:00</text>
+<text x="490.0" y="526" font-size="12" font-weight="600" text-anchor="middle" fill="#333">Feb 14</text>
+<line x1="595.0" x2="595.0" y1="70" y2="490" stroke="#f0f0f0"/>
+<text x="595.0" y="508" font-size="11" text-anchor="middle" fill="#555">06:00</text>
+<line x1="700.0" x2="700.0" y1="70" y2="490" stroke="#f0f0f0"/>
+<text x="700.0" y="508" font-size="11" text-anchor="middle" fill="#555">12:00</text>
+<line x1="805.0" x2="805.0" y1="70" y2="490" stroke="#f0f0f0"/>
+<text x="805.0" y="508" font-size="11" text-anchor="middle" fill="#555">18:00</text>
+<line x1="910.0" x2="910.0" y1="70" y2="490" stroke="#bbb"/>
+<text x="910.0" y="508" font-size="11" text-anchor="middle" fill="#555">00:00</text>
+<text x="910.0" y="526" font-size="12" font-weight="600" text-anchor="middle" fill="#333">Feb 14</text>
+<line x1="175.0" x2="175.0" y1="70" y2="490" stroke="#888" stroke-dasharray="4 3"/><text x="179.0" y="82" font-size="10" fill="#777">this run starts (step 2160)</text>
+<polyline fill="none" stroke="#1b9e77" stroke-width="2" opacity="0.85" points="280.0,276.9 297.5,276.9 315.0,297.9 332.5,360.9 350.0,360.9 367.5,360.9 385.0,360.9"/>
+<circle cx="245.0" cy="276.9" r="3.2" fill="#1b9e77"/>
+<circle cx="280.0" cy="276.9" r="3.2" fill="#1b9e77"/>
+<circle cx="297.5" cy="276.9" r="3.2" fill="#1b9e77"/>
+<circle cx="315.0" cy="297.9" r="3.2" fill="#1b9e77"/>
+<circle cx="332.5" cy="360.9" r="3.2" fill="#1b9e77"/>
+<circle cx="350.0" cy="360.9" r="3.2" fill="#1b9e77"/>
+<circle cx="367.5" cy="360.9" r="3.2" fill="#1b9e77"/>
+<circle cx="385.0" cy="360.9" r="3.2" fill="#1b9e77"/>
+<circle cx="630.0" cy="360.9" r="3.2" fill="#1b9e77"/>
+<circle cx="857.5" cy="360.9" r="3.2" fill="#1b9e77"/>
+<rect x="930" y="70" width="12" height="12" fill="#1b9e77"/><text x="948" y="81" font-size="12" fill="#222">Maya Okonkwo  <tspan font-weight="600">30</tspan></text>
+<circle cx="385.0" cy="277.8" r="3.2" fill="#d95f02"/>
+<circle cx="455.0" cy="277.8" r="3.2" fill="#d95f02"/>
+<circle cx="875.0" cy="277.8" r="3.2" fill="#d95f02"/>
+<rect x="930" y="96" width="12" height="12" fill="#d95f02"/><text x="948" y="107" font-size="12" fill="#222">Luis Hernandez  <tspan font-weight="600">50</tspan></text>
+<polyline fill="none" stroke="#7570b3" stroke-width="2" opacity="0.85" points="385.0,278.6 402.5,278.6"/>
+<circle cx="385.0" cy="278.6" r="3.2" fill="#7570b3"/>
+<circle cx="402.5" cy="278.6" r="3.2" fill="#7570b3"/>
+<rect x="930" y="122" width="12" height="12" fill="#7570b3"/><text x="948" y="133" font-size="12" fill="#222">Denise Brooks  <tspan font-weight="600">50</tspan></text>
+<circle cx="245.0" cy="279.6" r="3.2" fill="#e7298a"/>
+<circle cx="280.0" cy="279.6" r="3.2" fill="#e7298a"/>
+<circle cx="490.0" cy="279.6" r="3.2" fill="#e7298a"/>
+<rect x="930" y="148" width="12" height="12" fill="#e7298a"/><text x="948" y="159" font-size="12" fill="#222">Rachel Nguyen  <tspan font-weight="600">50</tspan></text>
+<polyline fill="none" stroke="#66a61e" stroke-width="2" opacity="0.85" points="332.5,364.4 350.0,364.4 367.5,364.4 385.0,364.4 402.5,364.4 420.0,364.4 437.5,364.4 455.0,364.4"/>
+<polyline fill="none" stroke="#66a61e" stroke-width="2" opacity="0.85" points="665.0,364.4 682.5,364.4"/>
+<circle cx="332.5" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="350.0" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="367.5" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="385.0" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="402.5" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="420.0" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="437.5" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="455.0" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="665.0" cy="364.4" r="3.2" fill="#66a61e"/>
+<circle cx="682.5" cy="364.4" r="3.2" fill="#66a61e"/>
+<rect x="930" y="174" width="12" height="12" fill="#66a61e"/><text x="948" y="185" font-size="12" fill="#222">Tom Whitaker  <tspan font-weight="600">30</tspan></text>
+<polyline fill="none" stroke="#e6ab02" stroke-width="2" opacity="0.85" points="227.5,281.4 245.0,281.4"/>
+<polyline fill="none" stroke="#e6ab02" stroke-width="2" opacity="0.85" points="280.0,281.4 297.5,281.4 315.0,365.4 332.5,365.4 350.0,365.4 367.5,365.4 385.0,365.4"/>
+<circle cx="227.5" cy="281.4" r="3.2" fill="#e6ab02"/>
+<circle cx="245.0" cy="281.4" r="3.2" fill="#e6ab02"/>
+<circle cx="280.0" cy="281.4" r="3.2" fill="#e6ab02"/>
+<circle cx="297.5" cy="281.4" r="3.2" fill="#e6ab02"/>
+<circle cx="315.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="332.5" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="350.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="367.5" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="385.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="420.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="647.5" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="700.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="735.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="805.0" cy="365.4" r="3.2" fill="#e6ab02"/>
+<circle cx="892.5" cy="365.4" r="3.2" fill="#e6ab02"/>
+<rect x="930" y="200" width="12" height="12" fill="#e6ab02"/><text x="948" y="211" font-size="12" fill="#222">Aisha Rahman  <tspan font-weight="600">30</tspan></text>
+<polyline fill="none" stroke="#1f78b4" stroke-width="2" opacity="0.85" points="262.5,282.2 280.0,282.2"/>
+<polyline fill="none" stroke="#1f78b4" stroke-width="2" opacity="0.85" points="332.5,366.2 350.0,366.2 367.5,366.2 385.0,366.2 402.5,366.2 420.0,366.2 437.5,366.2"/>
+<polyline fill="none" stroke="#1f78b4" stroke-width="2" opacity="0.85" points="647.5,366.2 665.0,366.2 682.5,366.2 700.0,366.2 717.5,366.2 735.0,366.2 752.5,366.2 770.0,366.2 787.5,366.2 805.0,366.2 822.5,366.2"/>
+<circle cx="262.5" cy="282.2" r="3.2" fill="#1f78b4"/>
+<circle cx="280.0" cy="282.2" r="3.2" fill="#1f78b4"/>
+<circle cx="332.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="350.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="367.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="385.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="402.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="420.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="437.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="647.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="665.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="682.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="700.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="717.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="735.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="752.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="770.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="787.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="805.0" cy="366.2" r="3.2" fill="#1f78b4"/>
+<circle cx="822.5" cy="366.2" r="3.2" fill="#1f78b4"/>
+<rect x="930" y="226" width="12" height="12" fill="#1f78b4"/><text x="948" y="237" font-size="12" fill="#222">Marcus Williams  <tspan font-weight="600">30</tspan></text>
+<circle cx="262.5" cy="283.1" r="3.2" fill="#a6761d"/>
+<rect x="930" y="252" width="12" height="12" fill="#a6761d"/><text x="948" y="263" font-size="12" fill="#222">Elena Chen  <tspan font-weight="600">50</tspan></text>
+<text x="930" y="294" font-size="10" fill="#777">number = last usable reading</text>
+<text x="70" y="548" font-size="10" fill="#777">Source: experiment/opinions.jsonl of prod-long-2day-c. Redrawn from the same data as the dashboard graph. Points are nudged up to 4 px so overlapping lines stay visible.</text></svg>
+<p>Redrawn from <code>experiment/opinions.jsonl</code>, the same readings the dashboard shows. Dashed line: where this run's segment begins.</p>
+<table>
+<tr><th>Resident</th><th>Usable readings</th><th>First usable</th><th>Last usable</th><th>Distinct scores</th><th>Share of steps asleep</th></tr>
+<tr><td>Aisha Rahman</td><td>15</td><td>50 (Feb 13 09:00)</td><td>30 (Feb 14 23:00)</td><td>50, 30</td><td>53%</td></tr><tr><td>Marcus Williams</td><td>20</td><td>50 (Feb 13 11:00)</td><td>30 (Feb 14 19:00)</td><td>50, 30</td><td>48%</td></tr><tr><td>Maya Okonkwo</td><td>10</td><td>50 (Feb 13 10:00)</td><td>30 (Feb 14 21:00)</td><td>50, 45, 30</td><td>50%</td></tr><tr><td>Tom Whitaker</td><td>10</td><td>30 (Feb 13 15:00)</td><td>30 (Feb 14 11:00)</td><td>30</td><td>34%</td></tr><tr><td>Rachel Nguyen</td><td>3</td><td>50 (Feb 13 10:00)</td><td>50 (Feb 14 00:00)</td><td>50</td><td>52%</td></tr><tr><td>Luis Hernandez</td><td>3</td><td>50 (Feb 13 18:00)</td><td>50 (Feb 14 22:00)</td><td>50</td><td>60%</td></tr><tr><td>Denise Brooks</td><td>2</td><td>50 (Feb 13 18:00)</td><td>50 (Feb 13 19:00)</td><td>50</td><td>50%</td></tr><tr><td>Elena Chen</td><td>1</td><td>50 (Feb 13 11:00)</td><td>50 (Feb 13 11:00)</td><td>50</td><td>92%</td></tr>
+</table>
+<div class="warn"><b>Read this before using the graph.</b> 376 readings were taken (47 times x 8 residents). <b>312 have no usable rating:</b> 241 because the resident was asleep at the reading time, 71 because the model found nothing in their own words to score. Only 64 are real. The "last usable" values are not end-of-day values: Elena's is from Feb 13 at 11:00 and Denise's from Feb 13 at 19:00. Elena was asleep in 92% of steps, which I have not explained. A flat line means "no new reading" at least as often as "no change".</div>
+<p><b>What can be said:</b> Aisha, Marcus and Maya moved from 50 to 30 around the middle of Feb 13; Tom's first usable reading was already 30. <b>What cannot:</b> anything about Elena, Denise, Luis or Rachel, who have 1 to 3 readings each.</p>
+
+<h2>5. Conversations</h2>
+<p>Counting distinct conversations in the 17,278 movement files gives <b>6, all on day 1</b> (steps 4,757 to 6,400, about 13:00 to 17:50 on Feb 13). <b>None on day 2.</b> The earlier 5-day run had 214.</p>
+<table>
+<tr><th>Step</th><th>Who</th><th>Lines</th></tr>
+<tr><td>4,757</td><td>Aisha Rahman, Maya Okonkwo</td><td>11</td></tr>
+<tr><td>5,096</td><td>Marcus Williams, Tom Whitaker</td><td>8</td></tr>
+<tr><td>5,194</td><td>Aisha Rahman, Marcus Williams</td><td>6</td></tr>
+<tr><td>5,268</td><td>Marcus Williams, Maya Okonkwo</td><td>9</td></tr>
+<tr><td>5,730</td><td>Maya Okonkwo, Tom Whitaker</td><td>10</td></tr>
+<tr><td>6,400</td><td>Aisha Rahman, Marcus Williams</td><td>4</td></tr>
+</table>
+<p>Luis, Denise, Rachel and Elena took part in none. That matches their few stance readings. <b>The cause is not diagnosed.</b> It could be the model, the longer text, the 8-resident base, or a prompt problem. Stances can only move through conversation in this setup, so this needs an answer before any comparison.</p>
+
+<h2>6. Problems met and fixes (all in the clone, none committed)</h2>
+<ul>
+<li><b>Brace echo</b> (<code>run_gpt_prompt.py</code>): the location prompts end with an open brace, which the model echoes. Fix: strip the leading brace; check the arena against the places that resident may use and pick a random allowed one if it does not match.</li>
+<li><b>state.json lock</b> (<code>dashboard_bridge.py</code>): the retry patch from the original repo, applied. Retries 10 times, then skips one snapshot.</li>
+<li><b>Movement file lock</b> (<code>reverie.py</code>): the rename now retries up to 50 times, 0.1 s apart (about 5 s). The data is kept, not skipped.</li>
+<li><b>Windows dashboard patch</b> (<code>dashboard.py</code>, <code>views.py</code>): path separators and process check, from commit 4526806e of the original repo.</li>
+<li><b>Model switch</b> (<code>utils.py</code>, gitignored): production mode and <code>gpt-4.1-mini</code>.</li>
+</ul>
+
+<h2>7. What this run can and cannot show</h2>
+<ul>
+<li>It shows the pipeline works end to end on <code>gpt-4.1-mini</code> with the lengthened persona text: no model errors in 2 game days.</li>
+<li>It does <b>not</b> show whether longer text changes stances. There is one run, one seed, no control, and 83% of readings are gaps.</li>
+<li>No whispers or events were injected, so any movement is from the residents' own behaviour and seed memories.</li>
+</ul>
+
+<h2>8. Suggested next steps</h2>
+<ol>
+<li>Click <b>Finish</b> on <code>prod-long-2day-c</code> so the last 358 steps are saved (the saved record stops at 16,920).</li>
+<li>Find out why conversations nearly stopped, and why Elena sleeps 92% of the time.</li>
+<li>Fix the stance gaps (for example, read only when residents are awake), then run the control from <code>base_the_ville_datacenter_n8_private</code> with identical settings.</li>
+<li>Only then run the second 2 days (Continue from this run, seed empty), and repeat each condition at least 2 to 3 times.</li>
+</ol>
+</body></html>

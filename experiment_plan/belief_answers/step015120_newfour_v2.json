@@ -1,0 +1,301 @@
+{
+  "form_version": "v2",
+  "checkpoint": "stg-week-n12-seed1-a2-ckpt-015120",
+  "step": 15120,
+  "time": "February 14, 2023, 18:00:00",
+  "temperature": 0.0,
+  "answers": {
+    "Caleb Rivera": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "temporary_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "While temporary jobs may provide immediate relief, I believe they can lead to more permanent positions if the datacenter proves beneficial to the community."
+        },
+        {
+          "cause": {
+            "topic": "emissions",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "If the datacenter contributes to increased emissions, it will erode community trust in the company, which is crucial for local support."
+        },
+        {
+          "cause": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "property_values",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "Higher sales at local businesses could indicate a thriving economy, which might positively impact property values."
+        },
+        {
+          "cause": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If the datacenter contributes positively to public services funding, it could enhance trust in the company among residents."
+        },
+        {
+          "cause": {
+            "topic": "residents_say",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "When residents feel they have a say in decisions, it fosters trust in the company, which is vital for community relations."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\": [{\"cause\": {\"topic\": \"temporary_jobs\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"permanent_jobs\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"While temporary jobs may provide immediate relief, I believe they can lead to more permanent positions if the datacenter proves beneficial to the community.\"}, {\"cause\": {\"topic\": \"emissions\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"trust_in_company\", \"trend\": \"less\"}, \"strength\": 5, \"sure\": 5, \"reason\": \"If the datacenter contributes to increased emissions, it will erode community trust in the company, which is crucial for local support.\"}, {\"cause\": {\"topic\": \"local_business_sales\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"property_values\", \"trend\": \"more\"}, \"strength\": 3, \"sure\": 3, \"reason\": \"Higher sales at local businesses could indicate a thriving economy, which might positively impact property values.\"}, {\"cause\": {\"topic\": \"public_services_funding\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"trust_in_company\", \"trend\": \"more\"}, \"strength\": 3, \"sure\": 3, \"reason\": \"If the datacenter contributes positively to public services funding, it could enhance trust in the company among residents.\"}, {\"cause\": {\"topic\": \"residents_say\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"trust_in_company\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"When residents feel they have a say in decisions, it fosters trust in the company, which is vital for community relations.\"}], \"network_confidence\": 4}"
+    },
+    "Daniel Kim": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "well_water_level",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "less"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "As a farmer, low well water levels directly impact my crop yield, which in turn affects local businesses that rely on my produce."
+        },
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If the datacenter is built, it could increase tax revenue for the town, which is crucial for funding public services."
+        },
+        {
+          "cause": {
+            "topic": "local_business_sales",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "property_values",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Declining sales at local businesses can lead to lower property values, affecting my financial stability."
+        },
+        {
+          "cause": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "residents_say",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If the community loses trust in the company behind the datacenter, residents may feel they have less influence over decisions that affect them."
+        },
+        {
+          "cause": {
+            "topic": "temporary_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "permanent_jobs",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "While the datacenter may create temporary jobs, I worry that it won't lead to lasting employment opportunities for the community."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\": [{\"cause\": {\"topic\": \"well_water_level\", \"trend\": \"less\"}, \"effect\": {\"topic\": \"local_business_sales\", \"trend\": \"less\"}, \"strength\": 5, \"sure\": 5, \"reason\": \"As a farmer, low well water levels directly impact my crop yield, which in turn affects local businesses that rely on my produce.\"},{\"cause\": {\"topic\": \"datacenter_built\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"tax_revenue\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"If the datacenter is built, it could increase tax revenue for the town, which is crucial for funding public services.\"},{\"cause\": {\"topic\": \"local_business_sales\", \"trend\": \"less\"}, \"effect\": {\"topic\": \"property_values\", \"trend\": \"less\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"Declining sales at local businesses can lead to lower property values, affecting my financial stability.\"},{\"cause\": {\"topic\": \"trust_in_company\", \"trend\": \"less\"}, \"effect\": {\"topic\": \"residents_say\", \"trend\": \"less\"}, \"strength\": 3, \"sure\": 3, \"reason\": \"If the community loses trust in the company behind the datacenter, residents may feel they have less influence over decisions that affect them.\"},{\"cause\": {\"topic\": \"temporary_jobs\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"permanent_jobs\", \"trend\": \"less\"}, \"strength\": 3, \"sure\": 3, \"reason\": \"While the datacenter may create temporary jobs, I worry that it won't lead to lasting employment opportunities for the community.\"}],\"network_confidence\": 4}"
+    },
+    "Nora Wadia": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "public_services_funding",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "As a librarian, I see firsthand how funding cuts affect public services like libraries and schools, and I believe that increased tax revenue from the datacenter could help alleviate some of those pressures."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Having more permanent jobs at the datacenter could lead to increased tax contributions, which would support public services that are crucial for our community."
+        },
+        {
+          "cause": {
+            "topic": "emissions",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If the datacenter contributes to higher emissions, it will erode trust in the company, especially since I've seen how environmental concerns impact community health and quality of life."
+        },
+        {
+          "cause": {
+            "topic": "noise_and_traffic",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "property_values",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "Increased noise and traffic from the datacenter could negatively affect property values, which is a concern for me as a homeowner in the Ville."
+        },
+        {
+          "cause": {
+            "topic": "electricity_bills",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "Higher electricity bills for residents and businesses could lead to decreased sales at local shops, which is troubling given my interest in supporting local businesses."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"public_services_funding\",\"trend\":\"less\"},\"effect\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"strength\":5,\"sure\":5,\"reason\":\"As a librarian, I see firsthand how funding cuts affect public services like libraries and schools, and I believe that increased tax revenue from the datacenter could help alleviate some of those pressures.\"},{\"cause\":{\"topic\":\"permanent_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"Having more permanent jobs at the datacenter could lead to increased tax contributions, which would support public services that are crucial for our community.\"},{\"cause\":{\"topic\":\"emissions\",\"trend\":\"more\"},\"effect\":{\"topic\":\"trust_in_company\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"If the datacenter contributes to higher emissions, it will erode trust in the company, especially since I've seen how environmental concerns impact community health and quality of life.\"},{\"cause\":{\"topic\":\"noise_and_traffic\",\"trend\":\"more\"},\"effect\":{\"topic\":\"property_values\",\"trend\":\"less\"},\"strength\":3,\"sure\":3,\"reason\":\"Increased noise and traffic from the datacenter could negatively affect property values, which is a concern for me as a homeowner in the Ville.\"},{\"cause\":{\"topic\":\"electricity_bills\",\"trend\":\"more\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"less\"},\"strength\":3,\"sure\":3,\"reason\":\"Higher electricity bills for residents and businesses could lead to decreased sales at local shops, which is troubling given my interest in supporting local businesses.\"}],\"network_confidence\":4}"
+    },
+    "Sofia Alvarez": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "temporary_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "More temporary jobs from the datacenter could lead to increased tax revenue, which would help fund public services like libraries and schools that are important for our community."
+        },
+        {
+          "cause": {
+            "topic": "local_business_sales",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "property_values",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If local businesses see a decline in sales due to the datacenter, it could negatively impact property values, which is concerning for my financial situation."
+        },
+        {
+          "cause": {
+            "topic": "emissions",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "well_water_level",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Increased emissions from the datacenter could lead to environmental degradation, affecting our local water supply, which is vital for everyone."
+        },
+        {
+          "cause": {
+            "topic": "worker_hours",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 4,
+          "reason": "If workers at The Willows Market continue to have their hours cut, it could erode trust in the company and its commitment to the community."
+        },
+        {
+          "cause": {
+            "topic": "noise_and_traffic",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "residents_say",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "Increased noise and traffic from the datacenter could make residents feel like they have less say in community decisions, which is frustrating."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"temporary_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":5,\"sure\":5,\"reason\":\"More temporary jobs from the datacenter could lead to increased tax revenue, which would help fund public services like libraries and schools that are important for our community.\"},{\"cause\":{\"topic\":\"local_business_sales\",\"trend\":\"less\"},\"effect\":{\"topic\":\"property_values\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"If local businesses see a decline in sales due to the datacenter, it could negatively impact property values, which is concerning for my financial situation.\"},{\"cause\":{\"topic\":\"emissions\",\"trend\":\"more\"},\"effect\":{\"topic\":\"well_water_level\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"Increased emissions from the datacenter could lead to environmental degradation, affecting our local water supply, which is vital for everyone.\"},{\"cause\":{\"topic\":\"worker_hours\",\"trend\":\"less\"},\"effect\":{\"topic\":\"trust_in_company\",\"trend\":\"less\"},\"strength\":3,\"sure\":4,\"reason\":\"If workers at The Willows Market continue to have their hours cut, it could erode trust in the company and its commitment to the community.\"},{\"cause\":{\"topic\":\"noise_and_traffic\",\"trend\":\"more\"},\"effect\":{\"topic\":\"residents_say\",\"trend\":\"less\"},\"strength\":3,\"sure\":3,\"reason\":\"Increased noise and traffic from the datacenter could make residents feel like they have less say in community decisions, which is frustrating.\"}],\"network_confidence\":4}"
+    }
+  }
+}

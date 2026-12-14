@@ -208,4 +208,14 @@ def write_state(rs, status, run_left=0, force=True):
   tmp = STATE_FILE + ".tmp"
   with open(tmp, "w") as f:
     json.dump(state, f, default=str)
-  os.replace(tmp, STATE_FILE)
+  # On Windows the replace fails while the dashboard has state.json open.
+  # Retry briefly, then skip: the next step writes a fresh snapshot.
+  for attempt in range(10):
+    try:
+      os.replace(tmp, STATE_FILE)
+      break
+    except PermissionError:
+      if attempt == 9:
+        print("Dashboard state write skipped: state.json is locked.")
+      else:
+        time.sleep(0.05)

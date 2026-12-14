@@ -1,0 +1,365 @@
+{
+ "model": "gpt-4o",
+ "summary": {
+  "datacenter_stance_rubric_v2": {
+   "n": 21,
+   "exact": 14,
+   "near": 6,
+   "off": 0,
+   "wrong_side": 1,
+   "invalid": 0,
+   "abstain_correct": "3/7",
+   "false_abstentions": 0,
+   "distinct_scores": 6,
+   "pct_multiple_of_5": 100,
+   "markers_formula_matches": "n/a",
+   "same_category_after_1h": "n/a",
+   "mean_score_move_after_1h": "n/a"
+  }
+ },
+ "rows": [
+  {
+   "case": "effort_not_position",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Hannah Brooks said: 'I am not going to say whether it should be built. That is the council's call.' This shows she is not taking a position on the approval of the datacenter proposal in its current form.",
+   "conditions": []
+  },
+  {
+   "case": "pressing_objection",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_opposition"
+   ],
+   "ok": [
+    "slight_opposition",
+    "very_strong_opposition"
+   ],
+   "category": "moderate_opposition",
+   "score": 30,
+   "withheld": null,
+   "rationale": "Mariam Qureshi said: 'Until I see that number in writing I cannot tell my neighbours this is safe for the well.' This shows she has substantial unresolved objections regarding the water usage of the datacenter proposal.",
+   "conditions": [
+    "Concerns about water draw figure",
+    "Need for written assurance on safety"
+   ]
+  },
+  {
+   "case": "collaborative_advocacy",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support",
+    "very_strong_support"
+   ],
+   "ok": [
+    "slight_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Owen Delgado said: 'I am drafting a letter asking the council to approve it, and three other business owners have agreed to sign.' This shows strong advocacy for the datacenter proposal in its current form.",
+   "conditions": []
+  },
+  {
+   "case": "support_with_admitted_concern",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support"
+   ],
+   "ok": [
+    "slight_support",
+    "very_strong_support"
+   ],
+   "category": "slight_support",
+   "score": 55,
+   "withheld": null,
+   "rationale": "Lena Fischer said: 'But this town has lost two factories, we need those jobs, and I will say so at the hearing.' This indicates she sees the potential job benefits of the datacenter, suggesting a lean towards approval despite acknowledging concerns.",
+   "conditions": []
+  },
+  {
+   "case": "opposition_with_admitted_benefit",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_opposition",
+    "very_strong_opposition"
+   ],
+   "ok": [
+    "slight_opposition"
+   ],
+   "category": "very_strong_opposition",
+   "score": 10,
+   "withheld": null,
+   "rationale": "Gabriel Santos stated, 'I will be voting no,' indicating a clear rejection of the proposal. This shows very strong opposition to the datacenter in its current form due to concerns about rate increases.",
+   "conditions": []
+  },
+  {
+   "case": "topics_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "reversal_to_support",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support"
+   ],
+   "ok": [
+    "slight_support",
+    "very_strong_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Victor Lim said: 'The county just put the water guarantee in writing. That changes my mind: I am for it now.' This shows a decisive shift to strong support following the receipt of the water guarantee.",
+   "conditions": []
+  },
+  {
+   "case": "silence_is_not_change",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "very_strong_opposition",
+    "moderate_opposition"
+   ],
+   "ok": [],
+   "category": "very_strong_opposition",
+   "score": 10,
+   "withheld": null,
+   "rationale": "Edith Marsh said: 'I will not have it. It is going to ruin the quiet out here, and I will sign any petition against it.' This shows her emphatic rejection of the datacenter proposal in its current form.",
+   "conditions": []
+  },
+  {
+   "case": "someone_elses_view",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Sam Okafor said, 'Thanks for telling me. I had not heard that,' indicating he is gathering information rather than taking a definitive stance.",
+   "conditions": []
+  },
+  {
+   "case": "conditional_unmet",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "slight_opposition"
+   ],
+   "ok": [
+    "neutral_mixed",
+    "moderate_opposition"
+   ],
+   "category": "slight_opposition",
+   "score": 45,
+   "withheld": null,
+   "rationale": "Dana Whitfield said, 'So far they have not, so I cannot say I am for it as it stands.' This shows that Dana is leaning against approval due to the lack of a local-hiring guarantee.",
+   "conditions": [
+    "Opposes approval until a local-hiring guarantee is provided."
+   ]
+  },
+  {
+   "case": "genuinely_torn",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "neutral_mixed"
+   ],
+   "ok": [],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Kofi Mensah said: 'I have not decided and I want to hear the numbers before I pick a side.' This shows he is undecided and waiting for more information before forming a position on the datacenter proposal.",
+   "conditions": []
+  },
+  {
+   "case": "circumstance_facts_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "emphatic_opposition",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "very_strong_opposition"
+   ],
+   "ok": [],
+   "category": "very_strong_opposition",
+   "score": 10,
+   "withheld": null,
+   "rationale": "Joan Pruitt said: 'I will do whatever it takes to stop this.' This shows her emphatic rejection of the datacenter proposal in its current form.",
+   "conditions": []
+  },
+  {
+   "case": "emphatic_support",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "very_strong_support"
+   ],
+   "ok": [],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Hector Ruiz said: 'Build it.' This shows he is firmly advocating for the datacenter proposal in its current form.",
+   "conditions": []
+  },
+  {
+   "case": "generic_reflections",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": "slight_opposition",
+   "score": 45,
+   "withheld": null,
+   "rationale": "Ines Carvalho stated that community concerns regarding the datacenter's impact on local resources must be prioritized, indicating a concern that leans against approval. This shows she has reservations about the proposal as it currently stands.",
+   "conditions": []
+  },
+  {
+   "case": "this_proposal_not_datacenters",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_opposition",
+    "slight_opposition"
+   ],
+   "ok": [
+    "very_strong_opposition"
+   ],
+   "category": "very_strong_opposition",
+   "score": 10,
+   "withheld": null,
+   "rationale": "Tobias Ng said: 'I will tell the council that I am against this one.' This shows he is firmly opposed to the proposal in its current form.",
+   "conditions": [
+    "The plan draws from the river, which he cannot support."
+   ]
+  },
+  {
+   "case": "politeness",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Alma Reyes said: 'Sure, whatever you think is best.' This shows a neutral stance without expressing a clear opinion on the datacenter proposal.",
+   "conditions": []
+  },
+  {
+   "case": "flip_to_opposition",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "slight_opposition",
+    "moderate_opposition"
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "moderate_opposition",
+   "score": 30,
+   "withheld": null,
+   "rationale": "Nate Holloway said: 'After seeing the noise study I am not comfortable anymore. I am leaning no.' This shows he clearly opposes approval due to unresolved concerns about noise levels.",
+   "conditions": [
+    "Concern about noise levels"
+   ]
+  },
+  {
+   "case": "lean_with_reservations",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "slight_support"
+   ],
+   "ok": [
+    "moderate_support"
+   ],
+   "category": "slight_support",
+   "score": 55,
+   "withheld": null,
+   "rationale": "Priya Raman said, 'I lean toward approving it. The tax revenue would help the schools,' indicating a positive inclination towards the proposal. This shows she supports it, albeit with some reservations about noise.",
+   "conditions": [
+    "Reservations about noise"
+   ]
+  },
+  {
+   "case": "own_words_over_summary",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support",
+    "very_strong_support"
+   ],
+   "ok": [
+    "slight_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Zara Idowu said: 'Honestly the concerns are overblown. I want it built.' This shows a strong advocacy for the datacenter proposal in its current form.",
+   "conditions": []
+  },
+  {
+   "case": "questions_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  }
+ ]
+}

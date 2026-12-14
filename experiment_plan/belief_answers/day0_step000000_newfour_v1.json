@@ -1,0 +1,300 @@
+{
+  "checkpoint": "stg-week-n12-seed1-a-ckpt-000000",
+  "step": 0,
+  "time": "February 13, 2023, 00:00:00",
+  "temperature": 0.0,
+  "answers": {
+    "Caleb Rivera": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "temporary_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "More temporary jobs during construction can lead to more permanent positions once the datacenter is operational."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "More permanent jobs at the datacenter can increase local spending, boosting sales at shops and cafes."
+        },
+        {
+          "cause": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "Increased tax revenue from the datacenter can provide more funding for public services like libraries and schools."
+        },
+        {
+          "cause": {
+            "topic": "trust_in_company",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "residents_say",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If residents trust the company, they may feel they have more say in decisions affecting their community."
+        },
+        {
+          "cause": {
+            "topic": "emissions",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "grid_reliability",
+            "trend": "less"
+          },
+          "strength": 2,
+          "sure": 2,
+          "reason": "Increased emissions from the datacenter could strain the power grid, especially during peak demand."
+        }
+      ],
+      "network_confidence": 3,
+      "raw": "{\"links\": [{\"cause\": {\"topic\": \"temporary_jobs\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"permanent_jobs\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"More temporary jobs during construction can lead to more permanent positions once the datacenter is operational.\"}, {\"cause\": {\"topic\": \"permanent_jobs\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"local_business_sales\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"More permanent jobs at the datacenter can increase local spending, boosting sales at shops and cafes.\"}, {\"cause\": {\"topic\": \"tax_revenue\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"public_services_funding\", \"trend\": \"more\"}, \"strength\": 5, \"sure\": 5, \"reason\": \"Increased tax revenue from the datacenter can provide more funding for public services like libraries and schools.\"}, {\"cause\": {\"topic\": \"trust_in_company\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"residents_say\", \"trend\": \"more\"}, \"strength\": 3, \"sure\": 3, \"reason\": \"If residents trust the company, they may feel they have more say in decisions affecting their community.\"}, {\"cause\": {\"topic\": \"emissions\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"grid_reliability\", \"trend\": \"less\"}, \"strength\": 2, \"sure\": 2, \"reason\": \"Increased emissions from the datacenter could strain the power grid, especially during peak demand.\"}], \"network_confidence\": 3}"
+    },
+    "Daniel Kim": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "well_water_level",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "A large datacenter could increase water usage in the area, potentially lowering the water levels in local wells."
+        },
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "Building a datacenter would likely generate more tax revenue for the town."
+        },
+        {
+          "cause": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Increased tax revenue can provide more funding for public services like libraries and schools."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "More permanent jobs at the datacenter could lead to increased spending in local shops and cafes."
+        },
+        {
+          "cause": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "residents_say",
+            "trend": "less"
+          },
+          "strength": 2,
+          "sure": 2,
+          "reason": "If residents have less trust in the company, they may feel they have less say in decisions affecting their community."
+        }
+      ],
+      "network_confidence": 3,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"well_water_level\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"A large datacenter could increase water usage in the area, potentially lowering the water levels in local wells.\"},{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"strength\":5,\"sure\":5,\"reason\":\"Building a datacenter would likely generate more tax revenue for the town.\"},{\"cause\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"Increased tax revenue can provide more funding for public services like libraries and schools.\"},{\"cause\":{\"topic\":\"permanent_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"More permanent jobs at the datacenter could lead to increased spending in local shops and cafes.\"},{\"cause\":{\"topic\":\"trust_in_company\",\"trend\":\"less\"},\"effect\":{\"topic\":\"residents_say\",\"trend\":\"less\"},\"strength\":2,\"sure\":2,\"reason\":\"If residents have less trust in the company, they may feel they have less say in decisions affecting their community.\"}],\"network_confidence\":3}"
+    },
+    "Nora Wadia": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "Increased tax revenue from the datacenter would likely provide more funding for public services like libraries."
+        },
+        {
+          "cause": {
+            "topic": "temporary_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Short-term construction jobs can boost local business sales as workers spend money in the Ville."
+        },
+        {
+          "cause": {
+            "topic": "trust_in_company",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "residents_say",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If residents trust the company, they may feel they have more influence in the decision-making process."
+        },
+        {
+          "cause": {
+            "topic": "emissions",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "grid_reliability",
+            "trend": "less"
+          },
+          "strength": 2,
+          "sure": 2,
+          "reason": "Increased emissions from the datacenter could strain the power grid, especially during peak demand."
+        },
+        {
+          "cause": {
+            "topic": "noise_and_traffic",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "property_values",
+            "trend": "less"
+          },
+          "strength": 1,
+          "sure": 1,
+          "reason": "Higher noise and traffic levels from the datacenter could negatively impact property values in the area."
+        }
+      ],
+      "network_confidence": 3,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":5,\"sure\":5,\"reason\":\"Increased tax revenue from the datacenter would likely provide more funding for public services like libraries.\"},{\"cause\":{\"topic\":\"temporary_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"Short-term construction jobs can boost local business sales as workers spend money in the Ville.\"},{\"cause\":{\"topic\":\"trust_in_company\",\"trend\":\"more\"},\"effect\":{\"topic\":\"residents_say\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"If residents trust the company, they may feel they have more influence in the decision-making process.\"},{\"cause\":{\"topic\":\"emissions\",\"trend\":\"more\"},\"effect\":{\"topic\":\"grid_reliability\",\"trend\":\"less\"},\"strength\":2,\"sure\":2,\"reason\":\"Increased emissions from the datacenter could strain the power grid, especially during peak demand.\"},{\"cause\":{\"topic\":\"noise_and_traffic\",\"trend\":\"more\"},\"effect\":{\"topic\":\"property_values\",\"trend\":\"less\"},\"strength\":1,\"sure\":1,\"reason\":\"Higher noise and traffic levels from the datacenter could negatively impact property values in the area.\"}],\"network_confidence\":3}"
+    },
+    "Sofia Alvarez": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "Building a datacenter will likely create more lasting jobs for local residents."
+        },
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "electricity_bills",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "A datacenter will increase electricity demand, which could lead to higher bills for households."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "More jobs in the area can lead to increased spending at local shops and cafes."
+        },
+        {
+          "cause": {
+            "topic": "electricity_bills",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If electricity bills rise significantly, residents may lose trust in the company behind the datacenter."
+        },
+        {
+          "cause": {
+            "topic": "worker_hours",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "less"
+          },
+          "strength": 2,
+          "sure": 2,
+          "reason": "Fewer hours for workers can lead to lower overall income and less tax revenue for public services."
+        }
+      ],
+      "network_confidence": 3,
+      "raw": "{\"links\": [{\"cause\": {\"topic\": \"datacenter_built\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"permanent_jobs\", \"trend\": \"more\"}, \"strength\": 5, \"sure\": 5, \"reason\": \"Building a datacenter will likely create more lasting jobs for local residents.\"}, {\"cause\": {\"topic\": \"datacenter_built\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"electricity_bills\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"A datacenter will increase electricity demand, which could lead to higher bills for households.\"}, {\"cause\": {\"topic\": \"permanent_jobs\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"local_business_sales\", \"trend\": \"more\"}, \"strength\": 4, \"sure\": 4, \"reason\": \"More jobs in the area can lead to increased spending at local shops and cafes.\"}, {\"cause\": {\"topic\": \"electricity_bills\", \"trend\": \"more\"}, \"effect\": {\"topic\": \"trust_in_company\", \"trend\": \"less\"}, \"strength\": 3, \"sure\": 3, \"reason\": \"If electricity bills rise significantly, residents may lose trust in the company behind the datacenter.\"}, {\"cause\": {\"topic\": \"worker_hours\", \"trend\": \"less\"}, \"effect\": {\"topic\": \"public_services_funding\", \"trend\": \"less\"}, \"strength\": 2, \"sure\": 2, \"reason\": \"Fewer hours for workers can lead to lower overall income and less tax revenue for public services.\"}], \"network_confidence\": 3}"
+    }
+  }
+}

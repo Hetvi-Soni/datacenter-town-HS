@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1100" height="640" fill="#ffffff"/>
+<text x="60" y="30" font-size="20" font-weight="600" fill="#1a1a1a">Stance over 1 game day: prod-mihir-short-1day</text>
+<text x="60" y="52" font-size="12.5" fill="#666666">gpt-4.1-mini, short-text base, Mihir's branch (34ef2d81). Score 0 = opposed, 50 = mixed, 100 = support. Hours run Feb 13 00:00 to Feb 14 00:00.</text>
+<text x="60" y="70" font-size="12.5" fill="#666666">192 readings taken, 43 scored. The strip under each panel shows every reading: blue = scored, orange = model found nothing to score, grey = asleep.</text>
+<text x="60" y="88" font-size="13" font-weight="600" fill="#1a1a1a">Aisha Rahman</text>
+<text x="295" y="88" font-size="11.5" fill="#666666" text-anchor="end">11 of 24 scored</text>
+<line x1="60" y1="226.0" x2="295" y2="226.0" stroke="#dddddd" stroke-width="1"/>
+<text x="55" y="229.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="60" y1="161.0" x2="295" y2="161.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="55" y="164.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="60" y1="96.0" x2="295" y2="96.0" stroke="#dddddd" stroke-width="1"/>
+<text x="55" y="99.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="60.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="118.8" y="262" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="177.5" y="262" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="236.2" y="262" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="295.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<polyline fill="none" stroke="#1f4e79" stroke-width="1.8" points="138.3,161.0 157.9,161.0 177.5,161.0 197.1,161.0 206.9,161.0 216.7,161.0 226.5,161.0 236.2,161.0 246.0,161.0 285.2,161.0 295.0,161.0"/>
+<circle cx="138.3" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="157.9" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="177.5" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="197.1" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="206.9" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="216.7" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="226.5" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="236.2" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="246.0" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="285.2" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="295.0" cy="161.0" r="3" fill="#1f4e79"/>
+<rect x="65.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="75.2" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="85.0" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="94.8" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="104.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="114.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="124.1" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="133.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="143.7" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="153.5" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="163.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="173.1" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="182.9" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="192.7" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="202.5" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="212.3" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="222.1" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="231.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="241.6" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="251.4" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="261.2" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="271.0" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="280.8" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="290.6" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<text x="315" y="88" font-size="13" font-weight="600" fill="#1a1a1a">Denise Brooks</text>
+<text x="550" y="88" font-size="11.5" fill="#666666" text-anchor="end">4 of 24 scored</text>
+<line x1="315" y1="226.0" x2="550" y2="226.0" stroke="#dddddd" stroke-width="1"/>
+<text x="310" y="229.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="315" y1="161.0" x2="550" y2="161.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="310" y="164.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="315" y1="96.0" x2="550" y2="96.0" stroke="#dddddd" stroke-width="1"/>
+<text x="310" y="99.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="315.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="373.8" y="262" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="432.5" y="262" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="491.2" y="262" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="550.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<line x1="481.8" y1="96" x2="481.8" y2="248" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polyline fill="none" stroke="#1f4e79" stroke-width="1.8" points="393.3,161.0 491.2,167.5 501.0,167.5 510.8,167.5"/>
+<circle cx="393.3" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="491.2" cy="167.5" r="3" fill="#1f4e79"/>
+<circle cx="501.0" cy="167.5" r="3" fill="#1f4e79"/>
+<circle cx="510.8" cy="167.5" r="3" fill="#1f4e79"/>
+<rect x="320.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="330.2" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="340.0" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="349.8" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="359.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="369.4" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="379.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="388.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="398.7" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="408.5" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="418.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="428.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="437.9" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="447.7" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="457.5" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="467.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="477.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="486.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="496.6" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="506.4" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="516.2" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="526.0" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="535.8" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="545.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<text x="570" y="88" font-size="13" font-weight="600" fill="#1a1a1a">Elena Chen</text>
+<text x="805" y="88" font-size="11.5" fill="#666666" text-anchor="end">6 of 24 scored</text>
+<line x1="570" y1="226.0" x2="805" y2="226.0" stroke="#dddddd" stroke-width="1"/>
+<text x="565" y="229.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="570" y1="161.0" x2="805" y2="161.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="565" y="164.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="570" y1="96.0" x2="805" y2="96.0" stroke="#dddddd" stroke-width="1"/>
+<text x="565" y="99.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="570.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="628.8" y="262" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="687.5" y="262" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="746.2" y="262" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="805.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<line x1="746.4" y1="96" x2="746.4" y2="248" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polyline fill="none" stroke="#1f4e79" stroke-width="1.8" points="658.1,161.0 697.3,161.0 756.0,161.0 765.8,161.0 775.6,161.0 785.4,161.0"/>
+<circle cx="658.1" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="697.3" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="756.0" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="765.8" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="775.6" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="785.4" cy="161.0" r="3" fill="#1f4e79"/>
+<rect x="575.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="585.2" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="595.0" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="604.8" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="614.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="624.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="634.1" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="643.9" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="653.7" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="663.5" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="673.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="683.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="692.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="702.7" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="712.5" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="722.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="732.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="741.9" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="751.6" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="761.4" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="771.2" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="781.0" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="790.8" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="800.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<text x="825" y="88" font-size="13" font-weight="600" fill="#1a1a1a">Luis Hernandez</text>
+<text x="1060" y="88" font-size="11.5" fill="#666666" text-anchor="end">6 of 24 scored</text>
+<line x1="825" y1="226.0" x2="1060" y2="226.0" stroke="#dddddd" stroke-width="1"/>
+<text x="820" y="229.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="825" y1="161.0" x2="1060" y2="161.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="820" y="164.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="825" y1="96.0" x2="1060" y2="96.0" stroke="#dddddd" stroke-width="1"/>
+<text x="820" y="99.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="825.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="883.8" y="262" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="942.5" y="262" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="1001.2" y="262" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="1060.0" y="262" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<polyline fill="none" stroke="#1f4e79" stroke-width="1.8" points="903.3,161.0 922.9,161.0 962.1,161.0 1001.2,161.0 1011.0,161.0 1020.8,161.0"/>
+<circle cx="903.3" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="922.9" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="962.1" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="1001.2" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="1011.0" cy="161.0" r="3" fill="#1f4e79"/>
+<circle cx="1020.8" cy="161.0" r="3" fill="#1f4e79"/>
+<rect x="830.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="840.2" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="850.0" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="859.8" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="869.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="879.4" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="889.1" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="898.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="908.7" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="918.5" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="928.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="938.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="947.9" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="957.7" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="967.5" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="977.3" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="987.1" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="996.9" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="1006.6" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="1016.4" y="236" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="1026.2" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1036.0" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1045.8" y="236" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1055.6" y="236" width="8.8" height="9" fill="#b8b8b8"/>
+<text x="60" y="336" font-size="13" font-weight="600" fill="#1a1a1a">Marcus Williams</text>
+<text x="295" y="336" font-size="11.5" fill="#666666" text-anchor="end">4 of 24 scored</text>
+<line x1="60" y1="474.0" x2="295" y2="474.0" stroke="#dddddd" stroke-width="1"/>
+<text x="55" y="477.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="60" y1="409.0" x2="295" y2="409.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="55" y="412.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="60" y1="344.0" x2="295" y2="344.0" stroke="#dddddd" stroke-width="1"/>
+<text x="55" y="347.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="60.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="118.8" y="510" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="177.5" y="510" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="236.2" y="510" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="295.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<line x1="236.4" y1="344" x2="236.4" y2="496" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polyline fill="none" stroke="#1f4e79" stroke-width="1.8" points="246.0,435.0 255.8,435.0 265.6,435.0 275.4,435.0"/>
+<circle cx="246.0" cy="435.0" r="3" fill="#1f4e79"/>
+<circle cx="255.8" cy="435.0" r="3" fill="#1f4e79"/>
+<circle cx="265.6" cy="435.0" r="3" fill="#1f4e79"/>
+<circle cx="275.4" cy="435.0" r="3" fill="#1f4e79"/>
+<rect x="65.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="75.2" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="85.0" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="94.8" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="104.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="114.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="124.1" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="133.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="143.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="153.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="163.3" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="173.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="182.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="192.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="202.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="212.3" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="222.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="231.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="241.6" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="251.4" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="261.2" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="271.0" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="280.8" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="290.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<text x="315" y="336" font-size="13" font-weight="600" fill="#1a1a1a">Maya Okonkwo</text>
+<text x="550" y="336" font-size="11.5" fill="#666666" text-anchor="end">11 of 24 scored</text>
+<line x1="315" y1="474.0" x2="550" y2="474.0" stroke="#dddddd" stroke-width="1"/>
+<text x="310" y="477.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="315" y1="409.0" x2="550" y2="409.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="310" y="412.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="315" y1="344.0" x2="550" y2="344.0" stroke="#dddddd" stroke-width="1"/>
+<text x="310" y="347.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="315.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="373.8" y="510" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="432.5" y="510" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="491.2" y="510" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="550.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<line x1="481.8" y1="344" x2="481.8" y2="496" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polyline fill="none" stroke="#1f4e79" stroke-width="1.8" points="393.3,409.0 432.5,409.0 442.3,409.0 452.1,409.0 461.9,409.0 471.7,409.0 491.2,383.0 501.0,402.5 510.8,383.0 520.6,383.0 530.4,383.0"/>
+<circle cx="393.3" cy="409.0" r="3" fill="#1f4e79"/>
+<circle cx="432.5" cy="409.0" r="3" fill="#1f4e79"/>
+<circle cx="442.3" cy="409.0" r="3" fill="#1f4e79"/>
+<circle cx="452.1" cy="409.0" r="3" fill="#1f4e79"/>
+<circle cx="461.9" cy="409.0" r="3" fill="#1f4e79"/>
+<circle cx="471.7" cy="409.0" r="3" fill="#1f4e79"/>
+<circle cx="491.2" cy="383.0" r="3" fill="#1f4e79"/>
+<circle cx="501.0" cy="402.5" r="3" fill="#1f4e79"/>
+<circle cx="510.8" cy="383.0" r="3" fill="#1f4e79"/>
+<circle cx="520.6" cy="383.0" r="3" fill="#1f4e79"/>
+<circle cx="530.4" cy="383.0" r="3" fill="#1f4e79"/>
+<rect x="320.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="330.2" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="340.0" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="349.8" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="359.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="369.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="379.1" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="388.9" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="398.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="408.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="418.3" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="428.1" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="437.9" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="447.7" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="457.5" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="467.3" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="477.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="486.9" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="496.6" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="506.4" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="516.2" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="526.0" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="535.8" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="545.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<text x="570" y="336" font-size="13" font-weight="600" fill="#1a1a1a">Rachel Nguyen</text>
+<text x="805" y="336" font-size="11.5" fill="#666666" text-anchor="end">1 of 24 scored</text>
+<line x1="570" y1="474.0" x2="805" y2="474.0" stroke="#dddddd" stroke-width="1"/>
+<text x="565" y="477.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="570" y1="409.0" x2="805" y2="409.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="565" y="412.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="570" y1="344.0" x2="805" y2="344.0" stroke="#dddddd" stroke-width="1"/>
+<text x="565" y="347.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="570.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="628.8" y="510" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="687.5" y="510" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="746.2" y="510" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="805.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<circle cx="726.7" cy="409.0" r="3" fill="#1f4e79"/>
+<rect x="575.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="585.2" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="595.0" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="604.8" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="614.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="624.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="634.1" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="643.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="653.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="663.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="673.3" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="683.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="692.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="702.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="712.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="722.3" y="484" width="8.8" height="9" fill="#1f4e79"/>
+<rect x="732.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="741.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="751.6" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="761.4" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="771.2" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="781.0" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="790.8" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="800.6" y="484" width="8.8" height="9" fill="#e69f00"/>
+<text x="825" y="336" font-size="13" font-weight="600" fill="#1a1a1a">Tom Whitaker</text>
+<text x="1060" y="336" font-size="11.5" fill="#666666" text-anchor="end">0 of 24 scored</text>
+<line x1="825" y1="474.0" x2="1060" y2="474.0" stroke="#dddddd" stroke-width="1"/>
+<text x="820" y="477.5" font-size="10.5" fill="#666666" text-anchor="end">0</text>
+<line x1="825" y1="409.0" x2="1060" y2="409.0" stroke="#dddddd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="820" y="412.5" font-size="10.5" fill="#666666" text-anchor="end">50</text>
+<line x1="825" y1="344.0" x2="1060" y2="344.0" stroke="#dddddd" stroke-width="1"/>
+<text x="820" y="347.5" font-size="10.5" fill="#666666" text-anchor="end">100</text>
+<text x="825.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">00:00</text>
+<text x="883.8" y="510" font-size="10.5" fill="#666666" text-anchor="middle">06:00</text>
+<text x="942.5" y="510" font-size="10.5" fill="#666666" text-anchor="middle">12:00</text>
+<text x="1001.2" y="510" font-size="10.5" fill="#666666" text-anchor="middle">18:00</text>
+<text x="1060.0" y="510" font-size="10.5" fill="#666666" text-anchor="middle">24:00</text>
+<rect x="830.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="840.2" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="850.0" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="859.8" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="869.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="879.4" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="889.1" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<rect x="898.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="908.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="918.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="928.3" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="938.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="947.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="957.7" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="967.5" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="977.3" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="987.1" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="996.9" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1006.6" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1016.4" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1026.2" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1036.0" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1045.8" y="484" width="8.8" height="9" fill="#e69f00"/>
+<rect x="1055.6" y="484" width="8.8" height="9" fill="#b8b8b8"/>
+<line x1="60" y1="606" x2="84" y2="606" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="92" y="610" font-size="12" fill="#666666">a conversation this resident took part in (2 in the whole run)</text>
+<text x="60" y="630" font-size="12" fill="#666666">Rubric v1. A flat line means no new reading at least as often as no change.</text>
+</svg>

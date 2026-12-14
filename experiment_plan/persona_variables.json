@@ -1,0 +1,225 @@
+{
+  "_readme": "Analysis-only variables ('measure only'): the simulator does not read them and they were not in the prompts. new4 values were designed and built into the profiles. For original8, start position is in the profile text; link, expected_effect and reasoning_depth are DRAFT from Persona_Proposal_8_Residents.pdf and were not in the simulation. Use them to compare groups (as Belief Explorer compares demographic groups), not as ground truth.",
+  "residents": {
+    "Maya Okonkwo": {
+      "group": "original8",
+      "age": 34,
+      "role": "AI founder",
+      "start_position": "Support",
+      "stance_score": 2,
+      "link_to_datacenter": "direct",
+      "expected_effect": "benefit",
+      "reasoning_depth_1to5": 3,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Luis Hernandez": {
+      "group": "original8",
+      "age": 41,
+      "role": "Union electrician",
+      "start_position": "Conditional support",
+      "stance_score": 1,
+      "link_to_datacenter": "direct",
+      "expected_effect": "benefit",
+      "reasoning_depth_1to5": 3,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Denise Brooks": {
+      "group": "original8",
+      "age": 38,
+      "role": "Shop owner",
+      "start_position": "Leans support",
+      "stance_score": 1,
+      "link_to_datacenter": "indirect",
+      "expected_effect": "benefit",
+      "reasoning_depth_1to5": 2,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Rachel Nguyen": {
+      "group": "original8",
+      "age": 36,
+      "role": "Teacher and parent",
+      "start_position": "Undecided",
+      "stance_score": 0,
+      "link_to_datacenter": "indirect",
+      "expected_effect": "uncertain",
+      "reasoning_depth_1to5": 2,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Tom Whitaker": {
+      "group": "original8",
+      "age": 52,
+      "role": "Long-term homeowner",
+      "start_position": "Leans oppose",
+      "stance_score": -1,
+      "link_to_datacenter": "direct",
+      "expected_effect": "lose",
+      "reasoning_depth_1to5": 2,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Aisha Rahman": {
+      "group": "original8",
+      "age": 29,
+      "role": "Environmental advocate",
+      "start_position": "Conditional opposition",
+      "stance_score": -1,
+      "link_to_datacenter": "indirect",
+      "expected_effect": "lose",
+      "reasoning_depth_1to5": 5,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Marcus Williams": {
+      "group": "original8",
+      "age": 45,
+      "role": "Community organizer",
+      "start_position": "Oppose",
+      "stance_score": -2,
+      "link_to_datacenter": "indirect",
+      "expected_effect": "lose",
+      "reasoning_depth_1to5": 3,
+      "starting_named_ties": 2,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Elena Chen": {
+      "group": "original8",
+      "age": 47,
+      "role": "Utility planner",
+      "start_position": "Evidence dependent",
+      "stance_score": 0,
+      "link_to_datacenter": "direct",
+      "expected_effect": "uncertain",
+      "reasoning_depth_1to5": 5,
+      "starting_named_ties": 1,
+      "seeded_belief_status": "draft",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role"
+      ]
+    },
+    "Caleb Rivera": {
+      "group": "new4",
+      "age": 27,
+      "role": "Graduate, pub shifts, tutor",
+      "start_position": "Hopeful, unsure he would be hired",
+      "stance_score": 1,
+      "link_to_datacenter": "direct",
+      "expected_effect": "benefit",
+      "reasoning_depth_1to5": 5,
+      "starting_named_ties": 0,
+      "seeded_belief_status": "designed",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role",
+        "link_to_datacenter",
+        "expected_effect",
+        "reasoning_depth_1to5",
+        "seeded_belief"
+      ]
+    },
+    "Daniel Kim": {
+      "group": "new4",
+      "age": 42,
+      "role": "Small-scale farmer",
+      "start_position": "Worried, wants facts",
+      "stance_score": -1,
+      "link_to_datacenter": "direct",
+      "expected_effect": "lose",
+      "reasoning_depth_1to5": 3,
+      "starting_named_ties": 0,
+      "seeded_belief_status": "designed",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role",
+        "link_to_datacenter",
+        "expected_effect",
+        "reasoning_depth_1to5",
+        "seeded_belief"
+      ]
+    },
+    "Nora Wadia": {
+      "group": "new4",
+      "age": 35,
+      "role": "Librarian",
+      "start_position": "Cautiously positive",
+      "stance_score": 1,
+      "link_to_datacenter": "indirect",
+      "expected_effect": "benefit",
+      "reasoning_depth_1to5": 4,
+      "starting_named_ties": 0,
+      "seeded_belief_status": "designed",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role",
+        "link_to_datacenter",
+        "expected_effect",
+        "reasoning_depth_1to5",
+        "seeded_belief"
+      ]
+    },
+    "Sofia Alvarez": {
+      "group": "new4",
+      "age": 31,
+      "role": "Grocery assistant",
+      "start_position": "Unsure, has not thought about it",
+      "stance_score": 0,
+      "link_to_datacenter": "indirect",
+      "expected_effect": "lose",
+      "reasoning_depth_1to5": 2,
+      "starting_named_ties": 0,
+      "seeded_belief_status": "designed",
+      "in_simulation_profile": [
+        "start_position",
+        "age",
+        "role",
+        "link_to_datacenter",
+        "expected_effect",
+        "reasoning_depth_1to5",
+        "seeded_belief"
+      ]
+    }
+  }
+}

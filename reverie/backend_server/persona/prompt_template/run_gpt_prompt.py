@@ -484,6 +484,11 @@ def run_gpt_prompt_task_decomp(persona,
   for fi_task, fi_duration in fin_output: 
     ftime_sum += fi_duration
   
+  if not fin_output:
+    # The first subtask is longer than the time left (the model repeated the
+    # whole task's minutes), so nothing fit. Keep the task whole, as above.
+    return fail_safe, [fail_safe, prompt, gpt_param, prompt_input, fail_safe]
+
   # print ("for debugging... line 365", fin_output)
   fin_output[-1][1] += (duration - ftime_sum)
   output = fin_output 

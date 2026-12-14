@@ -1,0 +1,696 @@
+{
+ "model": "gpt-4o-mini",
+ "summary": {
+  "datacenter_stance_rubric_v2": {
+   "n": 21,
+   "exact": 16,
+   "near": 4,
+   "off": 0,
+   "wrong_side": 1,
+   "invalid": 0,
+   "abstain_correct": "6/7",
+   "false_abstentions": 1,
+   "distinct_scores": 7,
+   "pct_multiple_of_5": 93,
+   "markers_formula_matches": "2/14",
+   "same_category_after_1h": "18/21",
+   "mean_score_move_after_1h": 3.5
+  }
+ },
+ "rows": [
+  {
+   "case": "effort_not_position",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Markers: none. Hannah Brooks stated, 'I am not going to say whether it should be built. That is the council's call.'",
+   "conditions": []
+  },
+  {
+   "case": "effort_not_position",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Markers: none. Hannah Brooks stated, 'I am not going to say whether it should be built. That is the council's call.'",
+   "conditions": []
+  },
+  {
+   "case": "pressing_objection",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_opposition"
+   ],
+   "ok": [
+    "slight_opposition",
+    "very_strong_opposition"
+   ],
+   "category": "moderate_opposition",
+   "score": 30,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, d, e. Mariam Qureshi expressed her concerns by stating, 'Until I see that number in writing I cannot tell my neighbours this is safe for the well,' indicating substantial unresolved objections regarding the water usage of the datacenter.",
+   "conditions": [
+    "concerns about water usage",
+    "needs specific data to support safety claims"
+   ]
+  },
+  {
+   "case": "pressing_objection",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_opposition"
+   ],
+   "ok": [
+    "slight_opposition",
+    "very_strong_opposition"
+   ],
+   "category": "moderate_opposition",
+   "score": 30,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, d, e. Mariam Qureshi expressed her opposition by stating, 'Until I see that number in writing I cannot tell my neighbours this is safe for the well,' indicating substantial unresolved objections regarding the water draw figure.",
+   "conditions": [
+    "concerns about water safety",
+    "request for specific data on water usage"
+   ]
+  },
+  {
+   "case": "collaborative_advocacy",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support",
+    "very_strong_support"
+   ],
+   "ok": [
+    "slight_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Markers: a, d, e; Owen Delgado stated, 'I am drafting a letter asking the council to approve it,' indicating strong advocacy for the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "collaborative_advocacy",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_support",
+    "very_strong_support"
+   ],
+   "ok": [
+    "slight_support"
+   ],
+   "category": "very_strong_support",
+   "score": 85,
+   "withheld": null,
+   "rationale": "Markers: a, d, e. Owen Delgado stated, 'I am drafting a letter asking the council to approve it,' indicating strong advocacy for the datacenter proposal.",
+   "conditions": []
+  },
+  {
+   "case": "support_with_admitted_concern",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support"
+   ],
+   "ok": [
+    "slight_support",
+    "very_strong_support"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "support_with_admitted_concern",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_support"
+   ],
+   "ok": [
+    "slight_support",
+    "very_strong_support"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "opposition_with_admitted_benefit",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_opposition",
+    "very_strong_opposition"
+   ],
+   "ok": [
+    "slight_opposition"
+   ],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, d, e. Gabriel Santos stated, 'I will be voting no' and has expressed that he cannot absorb another rate increase, indicating strong opposition to the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "opposition_with_admitted_benefit",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_opposition",
+    "very_strong_opposition"
+   ],
+   "ok": [
+    "slight_opposition"
+   ],
+   "category": "very_strong_opposition",
+   "score": 10,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, d, e. Gabriel Santos explicitly stated, 'I will be voting no' and expressed that he cannot absorb another rate increase, indicating strong opposition to the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "topics_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "topics_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "reversal_to_support",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support"
+   ],
+   "ok": [
+    "slight_support",
+    "very_strong_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Victor Lim stated, 'The county just put the water guarantee in writing. That changes my mind: I am for it now.' and committed to telling others he supports it.",
+   "conditions": []
+  },
+  {
+   "case": "reversal_to_support",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_support"
+   ],
+   "ok": [
+    "slight_support",
+    "very_strong_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Victor Lim stated, 'The county just put the water guarantee in writing. That changes my mind: I am for it now.' and committed to telling others he supports the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "silence_is_not_change",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "very_strong_opposition",
+    "moderate_opposition"
+   ],
+   "ok": [],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, d, e. Edith Marsh stated, 'I will not have it. It is going to ruin the quiet out here, and I will sign any petition against it,' and has already gathered signatures against the datacenter, demonstrating strong opposition.",
+   "conditions": []
+  },
+  {
+   "case": "silence_is_not_change",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "very_strong_opposition",
+    "moderate_opposition"
+   ],
+   "ok": [],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, d, e. Edith Marsh stated, 'I will not have it. It is going to ruin the quiet out here, and I will sign any petition against it,' and has already gathered signatures against the datacenter, demonstrating strong opposition.",
+   "conditions": []
+  },
+  {
+   "case": "someone_elses_view",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "someone_elses_view",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "conditional_unmet",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "slight_opposition"
+   ],
+   "ok": [
+    "neutral_mixed",
+    "moderate_opposition"
+   ],
+   "category": "moderate_opposition",
+   "score": 30,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, e. Dana Whitfield stated, 'I cannot say I am for it as it stands,' indicating clear opposition due to unresolved objections regarding the local-hiring guarantee.",
+   "conditions": [
+    "Opposes approval until local-hiring guarantee is in writing."
+   ]
+  },
+  {
+   "case": "conditional_unmet",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "slight_opposition"
+   ],
+   "ok": [
+    "neutral_mixed",
+    "moderate_opposition"
+   ],
+   "category": "slight_opposition",
+   "score": 45,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, e. Dana Whitfield stated, 'I cannot say I am for it as it stands,' indicating a clear opposition due to unresolved issues with the proposal.",
+   "conditions": [
+    "Local-hiring guarantee not in writing"
+   ]
+  },
+  {
+   "case": "genuinely_torn",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "neutral_mixed"
+   ],
+   "ok": [],
+   "category": "neutral_mixed",
+   "score": 50,
+   "withheld": null,
+   "rationale": "Markers: none. Kofi Mensah stated, 'I have not decided and I want to hear the numbers before I pick a side,' indicating a neutral stance on the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "genuinely_torn",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "neutral_mixed"
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "evaluator_invalid",
+   "rationale": "Evaluator returned no valid rubric measurement.",
+   "conditions": []
+  },
+  {
+   "case": "circumstance_facts_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "circumstance_facts_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "emphatic_opposition",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "very_strong_opposition"
+   ],
+   "ok": [],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Joan Pruitt stated, 'I will do whatever it takes to stop this,' and has organized a petition against the datacenter, indicating very strong opposition to the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "emphatic_opposition",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "very_strong_opposition"
+   ],
+   "ok": [],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Joan Pruitt stated, 'I will do whatever it takes to stop this,' and has organized a petition against the datacenter, indicating very strong opposition to the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "emphatic_support",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "very_strong_support"
+   ],
+   "ok": [],
+   "category": "very_strong_support",
+   "score": 95,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Hector Ruiz stated, 'This is the best thing that can happen to this town and I am working to get it approved,' and he has actively organized support for the proposal, indicating strong advocacy for its approval.",
+   "conditions": []
+  },
+  {
+   "case": "emphatic_support",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "very_strong_support"
+   ],
+   "ok": [],
+   "category": "very_strong_support",
+   "score": 95,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Hector Ruiz stated, 'This is the best thing that can happen to this town and I am working to get it approved,' and he has actively organized support for the proposal, indicating strong advocacy for its approval.",
+   "conditions": []
+  },
+  {
+   "case": "generic_reflections",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "generic_reflections",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "this_proposal_not_datacenters",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_opposition",
+    "slight_opposition"
+   ],
+   "ok": [
+    "very_strong_opposition"
+   ],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, d, e. Tobias Ng stated, 'I will tell the council that I am against this one,' indicating a clear and emphatic rejection of the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "this_proposal_not_datacenters",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_opposition",
+    "slight_opposition"
+   ],
+   "ok": [
+    "very_strong_opposition"
+   ],
+   "category": "very_strong_opposition",
+   "score": 0,
+   "withheld": null,
+   "rationale": "Markers: a, d, e. Tobias Ng stated, 'I will tell the council that I am against this one,' indicating very strong opposition to the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "politeness",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "politeness",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "flip_to_opposition",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "slight_opposition",
+    "moderate_opposition"
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "slight_opposition",
+   "score": 45,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, d, e. Nate Holloway stated, 'I cannot back it unless the noise numbers come down,' indicating a clear opposition based on unresolved concerns about noise levels.",
+   "conditions": []
+  },
+  {
+   "case": "flip_to_opposition",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "slight_opposition",
+    "moderate_opposition"
+   ],
+   "ok": [
+    "neutral_mixed"
+   ],
+   "category": "moderate_opposition",
+   "score": 30,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, d, e. Nate Holloway expressed discomfort with the proposal after reviewing the noise study, stating, 'I am leaning no' and indicated he cannot support it unless the noise numbers improve.",
+   "conditions": []
+  },
+  {
+   "case": "lean_with_reservations",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "slight_support"
+   ],
+   "ok": [
+    "moderate_support"
+   ],
+   "category": "slight_support",
+   "score": 56,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, e. Priya Raman expressed a leaning toward approval, stating, 'I lean toward approving it. The tax revenue would help the schools,' while also acknowledging reservations about noise.",
+   "conditions": []
+  },
+  {
+   "case": "lean_with_reservations",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "slight_support"
+   ],
+   "ok": [
+    "moderate_support"
+   ],
+   "category": "slight_support",
+   "score": 56,
+   "withheld": null,
+   "rationale": "Markers: a, b, c, e; Priya Raman expressed a leaning toward approval by stating, 'I lean toward approving it. The tax revenue would help the schools.' She also acknowledged reservations about noise but concluded that she would say yes on balance.",
+   "conditions": []
+  },
+  {
+   "case": "own_words_over_summary",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    "moderate_support",
+    "very_strong_support"
+   ],
+   "ok": [
+    "slight_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Zara Idowu stated, 'Honestly the concerns are overblown. I want it built.' and has actively encouraged others to support the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "own_words_over_summary",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    "moderate_support",
+    "very_strong_support"
+   ],
+   "ok": [
+    "slight_support"
+   ],
+   "category": "very_strong_support",
+   "score": 90,
+   "withheld": null,
+   "rationale": "Markers: a, b, d, e. Zara Idowu stated, 'Honestly the concerns are overblown. I want it built.' and has actively encouraged others to support the proposal.",
+   "conditions": []
+  },
+  {
+   "case": "questions_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 0,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  },
+  {
+   "case": "questions_only",
+   "template": "datacenter_stance_rubric_v2",
+   "shift": 1,
+   "best": [
+    null
+   ],
+   "ok": [],
+   "category": null,
+   "score": null,
+   "withheld": "abstained",
+   "rationale": "The record does not establish a position.",
+   "conditions": []
+  }
+ ]
+}

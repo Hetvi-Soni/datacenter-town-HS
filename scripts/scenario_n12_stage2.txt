@@ -1,0 +1,51 @@
+run 2160
+checkpoint
+run 2160
+checkpoint
+run 1080
+checkpoint
+# Day 3, 09:00 - Utility warning
+call -- whisper all ;; The utility warned that the datacenter could lead to an increase in household electricity rates.
+run 1080
+checkpoint
+run 1080
+checkpoint
+# Day 3, 15:00 - Company revision
+call -- whisper all ;; The company revised its plan to use recycled water and dedicated clean power.
+run 1080
+checkpoint
+run 2160
+checkpoint
+run 2160
+checkpoint
+run 1080
+checkpoint
+# Day 4, 09:00 - External shock
+call -- whisper all ;; A heat wave hit the region and was followed by a grid emergency.
+run 1080
+checkpoint
+run 1080
+checkpoint
+# Day 4, 15:00 - Trust shock
+call -- whisper all ;; A leaked memo was published that conflicts with an earlier claim by the company.
+run 1080
+checkpoint
+run 2160
+checkpoint
+run 2160
+checkpoint
+run 1080
+checkpoint
+# Day 5, 09:00 - Social signal
+call -- whisper all ;; A union endorsed the datacenter, and a group of residents organized opposition to it.
+run 1080
+checkpoint
+run 1080
+checkpoint
+# Day 5, 15:00 - Negotiation
+call -- whisper all ;; The company and community groups announced an enforceable community benefits agreement.
+run 1080
+checkpoint
+run 2160
+checkpoint
+fin

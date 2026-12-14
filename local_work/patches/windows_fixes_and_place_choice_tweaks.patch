@@ -1,0 +1,143 @@
+diff --git a/environment/frontend_server/translator/dashboard.py b/environment/frontend_server/translator/dashboard.py
+index 58b55b47..db8a6b0a 100644
+--- a/environment/frontend_server/translator/dashboard.py
++++ b/environment/frontend_server/translator/dashboard.py
+@@ -85,7 +85,7 @@ def _sims():
+   sims = []
+   for meta_path in glob.glob("storage/*/reverie/meta.json"):
+     meta = _read_json(meta_path, {})
+-    name = meta_path.split("/")[1]
++    name = meta_path.replace("\\", "/").split("/")[1]
+     sims.append({"name": name, "step": meta.get("step", 0),
+                  "curr_time": meta.get("curr_time", ""),
+                  "fork": meta.get("fork_sim_code"),
+@@ -271,7 +271,7 @@ def _backend_status(state):
+ 
+ 
+ def dashboard(request):
+-  histories = sorted(p.split("static_dirs/assets/")[1]
++  histories = sorted(p.replace("\\", "/").split("static_dirs/assets/")[1]
+                      for p in glob.glob(HISTORY_GLOB))
+   return render(request, "dashboard/dashboard.html",
+                 {"histories_json": json.dumps(histories)})
+@@ -517,7 +517,8 @@ def dashboard_launch(request):
+   if os.path.exists(f"storage/{sim}"):
+     return JsonResponse({"error": f"{sim} already exists. Pick a new name."},
+                         status=400)
+-  allowed = [p.split("static_dirs/assets/")[1] for p in glob.glob(HISTORY_GLOB)]
++  allowed = [p.replace("\\", "/").split("static_dirs/assets/")[1]
++             for p in glob.glob(HISTORY_GLOB)]
+   if history and history not in allowed:
+     return JsonResponse({"error": "Unknown history file."}, status=400)
+   try:
+diff --git a/environment/frontend_server/translator/views.py b/environment/frontend_server/translator/views.py
+index 81813b5e..66ba9d1b 100644
+--- a/environment/frontend_server/translator/views.py
++++ b/environment/frontend_server/translator/views.py
+@@ -23,9 +23,27 @@ log = logging.getLogger("frontend.translator")
+ 
+ def _pid_alive(pid):
+   try:
+-    os.kill(int(pid), 0)
++    pid = int(pid)
++  except (TypeError, ValueError):
++    return False
++  if os.name == "nt":
++    # On Windows os.kill(pid, 0) is not a liveness check: signal 0 is
++    # CTRL_C_EVENT, which fails with WinError 87 and can interrupt a process.
++    import ctypes
++    kernel32 = ctypes.windll.kernel32
++    handle = kernel32.OpenProcess(0x1000, False, pid)  # QUERY_LIMITED_INFO
++    if not handle:
++      return False
++    try:
++      code = ctypes.c_ulong()
++      return (bool(kernel32.GetExitCodeProcess(handle, ctypes.byref(code)))
++              and code.value == 259)  # STILL_ACTIVE
++    finally:
++      kernel32.CloseHandle(handle)
++  try:
++    os.kill(pid, 0)
+     return True
+-  except (OSError, TypeError, ValueError):
++  except OSError:
+     return False
+ 
+ 
+diff --git a/reverie/backend_server/dashboard_bridge.py b/reverie/backend_server/dashboard_bridge.py
+index d46d7bad..a6124e0b 100644
+--- a/reverie/backend_server/dashboard_bridge.py
++++ b/reverie/backend_server/dashboard_bridge.py
+@@ -264,4 +264,14 @@ def write_state(rs, status, run_left=0, force=True):
+   tmp = STATE_FILE + ".tmp"
+   with open(tmp, "w") as f:
+     json.dump(state, f, default=str)
+-  os.replace(tmp, STATE_FILE)
++  # On Windows the replace fails while the dashboard has state.json open.
++  # Retry briefly, then skip: the next step writes a fresh snapshot.
++  for attempt in range(10):
++    try:
++      os.replace(tmp, STATE_FILE)
++      break
++    except PermissionError:
++      if attempt == 9:
++        print("Dashboard state write skipped: state.json is locked.")
++      else:
++        time.sleep(0.05)
+diff --git a/reverie/backend_server/persona/prompt_template/run_gpt_prompt.py b/reverie/backend_server/persona/prompt_template/run_gpt_prompt.py
+index fec75393..0496bc1d 100644
+--- a/reverie/backend_server/persona/prompt_template/run_gpt_prompt.py
++++ b/reverie/backend_server/persona/prompt_template/run_gpt_prompt.py
+@@ -568,7 +568,8 @@ def run_gpt_prompt_action_sector(action_description,
+ 
+ 
+   def __func_clean_up(gpt_response, prompt=""):
+-    cleaned_response = gpt_response.split("}")[0]
++    # The prompt ends with "{", so chat models often echo it back.
++    cleaned_response = gpt_response.split("}")[0].lstrip(" {")
+     return cleaned_response
+ 
+   def __func_validate(gpt_response, prompt=""): 
+@@ -698,7 +699,8 @@ def run_gpt_prompt_action_arena(action_description,
+     return prompt_input
+ 
+   def __func_clean_up(gpt_response, prompt=""):
+-    cleaned_response = gpt_response.split("}")[0]
++    # The prompt ends with "{", so chat models often echo it back.
++    cleaned_response = gpt_response.split("}")[0].lstrip(" {")
+     return cleaned_response
+ 
+   def __func_validate(gpt_response, prompt=""): 
+@@ -725,6 +727,10 @@ def run_gpt_prompt_action_arena(action_description,
+   output = safe_generate_response(prompt, gpt_param, 5, fail_safe,
+                                    __func_validate, __func_clean_up)
+   print (output)
++  arenas = [i.strip() for i in prompt_input[2].split(",")]
++  match = [i for i in arenas if i.lower() == output.strip().lower()]
++  # An arena the resident cannot enter would crash the run later.
++  output = match[0] if match else random.choice(arenas)
+   # y = f"{act_world}:{act_sector}"
+   # x = [i.strip() for i in persona.s_mem.get_str_accessible_sector_arenas(y).split(",")]
+   # if output not in x: 
+diff --git a/reverie/backend_server/reverie.py b/reverie/backend_server/reverie.py
+index 366b4786..026f05fe 100644
+--- a/reverie/backend_server/reverie.py
++++ b/reverie/backend_server/reverie.py
+@@ -50,7 +50,16 @@ def _write_json_atomic(path, obj):
+   tmp = f"{path}.tmp"
+   with open(tmp, "w") as outfile: 
+     outfile.write(json.dumps(obj, indent=2))
+-  os.replace(tmp, path)
++  # On Windows the replace fails while another process (the dashboard, a
++  # virus scanner) has the file open. The data matters, so wait it out.
++  for attempt in range(50): 
++    try: 
++      os.replace(tmp, path)
++      return
++    except PermissionError: 
++      if attempt == 49: 
++        raise
++      time.sleep(0.1)
+ 
+ 
+ ##############################################################################

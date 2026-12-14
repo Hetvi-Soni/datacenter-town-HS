@@ -1,0 +1,13 @@
+resident,group,age,role,start_position,stance_score,link_to_datacenter,expected_effect,reasoning_depth_1to5,starting_named_ties,seeded_belief_status
+Maya Okonkwo,original8,34,AI founder,Support,2,direct,benefit,3,2,draft
+Luis Hernandez,original8,41,Union electrician,Conditional support,1,direct,benefit,3,2,draft
+Denise Brooks,original8,38,Shop owner,Leans support,1,indirect,benefit,2,2,draft
+Rachel Nguyen,original8,36,Teacher and parent,Undecided,0,indirect,uncertain,2,2,draft
+Tom Whitaker,original8,52,Long-term homeowner,Leans oppose,-1,direct,lose,2,2,draft
+Aisha Rahman,original8,29,Environmental advocate,Conditional opposition,-1,indirect,lose,5,2,draft
+Marcus Williams,original8,45,Community organizer,Oppose,-2,indirect,lose,3,2,draft
+Elena Chen,original8,47,Utility planner,Evidence dependent,0,direct,uncertain,5,1,draft
+Caleb Rivera,new4,27,"Graduate, pub shifts, tutor","Hopeful, unsure he would be hired",1,direct,benefit,5,0,designed
+Daniel Kim,new4,42,Small-scale farmer,"Worried, wants facts",-1,direct,lose,3,0,designed
+Nora Wadia,new4,35,Librarian,Cautiously positive,1,indirect,benefit,4,0,designed
+Sofia Alvarez,new4,31,Grocery assistant,"Unsure, has not thought about it",0,indirect,lose,2,0,designed

@@ -1,0 +1,17 @@
+[
+  {"id": "datacenter_built", "name": "Datacenter built", "definition": "A large datacenter is built near Johnson Park."},
+  {"id": "temporary_jobs", "name": "Temporary jobs", "definition": "Short-term construction jobs for people who live in the Ville."},
+  {"id": "permanent_jobs", "name": "Permanent jobs", "definition": "Lasting jobs at the datacenter for people who live in the Ville."},
+  {"id": "electricity_bills", "name": "Electricity bills", "definition": "What households and small businesses in the Ville pay for electricity."},
+  {"id": "well_water_level", "name": "Well water level", "definition": "How much water is in local wells, including farm wells."},
+  {"id": "tax_revenue", "name": "Tax revenue", "definition": "Money the town collects in taxes from the company."},
+  {"id": "public_services_funding", "name": "Public services funding", "definition": "Money available for libraries, schools and other public services."},
+  {"id": "property_values", "name": "Property values", "definition": "What homes in the Ville are worth."},
+  {"id": "noise_and_traffic", "name": "Noise and traffic", "definition": "Industrial noise and truck traffic near homes."},
+  {"id": "emissions", "name": "Emissions", "definition": "Air pollution and greenhouse gases from the power used by the region."},
+  {"id": "grid_reliability", "name": "Grid reliability", "definition": "The power stays on, including during heat waves and peak demand."},
+  {"id": "local_business_sales", "name": "Local business sales", "definition": "Customers and sales at shops and cafes in the Ville."},
+  {"id": "trust_in_company", "name": "Trust in the company", "definition": "How much residents believe what the company says."},
+  {"id": "residents_say", "name": "Residents' say", "definition": "How much real say residents have in the decision."},
+  {"id": "worker_hours", "name": "Worker hours", "definition": "How many hours local shop and store workers are given."}
+]

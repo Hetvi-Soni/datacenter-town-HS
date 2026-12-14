@@ -1,0 +1,26 @@
+link_id,cause,cause_trend,effect,effect_trend,provisional_0to3,rationale
+1,datacenter_built,more,temporary_jobs,more,3,Construction of a large facility creates temporary jobs; event 2 itself says many temporary jobs
+2,datacenter_built,more,permanent_jobs,more,2,A few permanent operating jobs are created but event 2 says fewer permanent roles than residents may expect
+3,datacenter_built,more,electricity_bills,more,2,A very large new load can raise household rates; event 3 is a utility warning of this
+4,datacenter_built,more,electricity_bills,less,1,Large customers can spread fixed grid costs but this is contested
+5,datacenter_built,more,well_water_level,less,2,Depends on cooling design; event 4 (recycled water) shows the risk is real but can be reduced
+6,datacenter_built,more,tax_revenue,more,2,Taxes rise but event 1 mentions tax incentives that can cut the net revenue
+7,datacenter_built,more,property_values,less,1,Weak and site dependent; the site is on the outskirts
+8,datacenter_built,more,noise_and_traffic,more,3,Construction and cooling equipment produce noise and truck traffic
+9,datacenter_built,more,emissions,more,2,Depends on the power source; event 4 mentions dedicated clean power
+10,datacenter_built,more,grid_reliability,less,2,Large load can strain the grid; event 5 is a heat wave followed by a grid emergency
+11,datacenter_built,more,local_business_sales,more,2,Construction crews spend locally but only for a limited time
+12,datacenter_built,more,residents_say,less,1,A process matter; event 8 (enforceable agreement) shows it can be improved
+13,tax_revenue,more,public_services_funding,more,3,Higher tax income funds libraries and schools
+14,temporary_jobs,more,local_business_sales,more,2,Temporary workers spend in town while they work
+15,permanent_jobs,more,local_business_sales,more,2,Lasting jobs support local spending
+16,permanent_jobs,more,tax_revenue,more,2,More employment adds income-based taxes
+17,electricity_bills,more,worker_hours,less,2,Higher utility costs push stores to cut hours (the manager says this in Sofia's memories)
+18,electricity_bills,more,local_business_sales,less,2,Households with higher bills spend less locally
+19,noise_and_traffic,more,property_values,less,3,Well established effect near homes
+20,residents_say,more,trust_in_company,more,2,People trust a process they can influence more
+21,grid_reliability,less,electricity_bills,more,2,An unreliable grid needs costly upgrades that reach bills
+22,public_services_funding,more,property_values,more,2,Better services raise what homes are worth
+23,local_business_sales,more,tax_revenue,more,2,More sales add sales taxes
+24,worker_hours,more,local_business_sales,more,2,Workers with more hours spend more locally
+25,property_values,more,tax_revenue,more,3,Property taxes follow property values

@@ -1,0 +1,301 @@
+{
+  "form_version": "v2",
+  "checkpoint": "stg-week-n12-seed1-a-ckpt-000000",
+  "step": 0,
+  "time": "February 13, 2023, 00:00:00",
+  "temperature": 0.0,
+  "answers": {
+    "Caleb Rivera": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "temporary_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 4,
+          "reason": "If the datacenter creates temporary construction jobs, it could lead to more permanent positions for people like me who are looking for work in tech."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "More permanent jobs would likely increase tax revenue, which could benefit public services in the Ville."
+        },
+        {
+          "cause": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Increased tax revenue could lead to better funding for public services, which is important for the community."
+        },
+        {
+          "cause": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "Better public services could attract more residents and visitors, boosting sales for local businesses."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "worker_hours",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If more permanent jobs are created, it could lead to more hours for local workers, including those in the pub where I work."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"temporary_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"permanent_jobs\",\"trend\":\"more\"},\"strength\":5,\"sure\":4,\"reason\":\"If the datacenter creates temporary construction jobs, it could lead to more permanent positions for people like me who are looking for work in tech.\"},{\"cause\":{\"topic\":\"permanent_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"More permanent jobs would likely increase tax revenue, which could benefit public services in the Ville.\"},{\"cause\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"Increased tax revenue could lead to better funding for public services, which is important for the community.\"},{\"cause\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"Better public services could attract more residents and visitors, boosting sales for local businesses.\"},{\"cause\":{\"topic\":\"permanent_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"worker_hours\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"If more permanent jobs are created, it could lead to more hours for local workers, including those in the pub where I work.\"}],\"network_confidence\":4}"
+    },
+    "Daniel Kim": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "well_water_level",
+            "trend": "less"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "A large datacenter could use a significant amount of water, which worries me since my well ran low last summer."
+        },
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If the datacenter is built, it could bring in more tax revenue for the town, which might help local services."
+        },
+        {
+          "cause": {
+            "topic": "well_water_level",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If my well runs low and I can't farm, it will affect my income and spending in the Ville."
+        },
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "noise_and_traffic",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "The construction and operation of a datacenter could increase noise and traffic, which would disrupt the quiet of my farming life."
+        },
+        {
+          "cause": {
+            "topic": "well_water_level",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If the datacenter negatively impacts my well, it would make me trust the company less."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"well_water_level\",\"trend\":\"less\"},\"strength\":5,\"sure\":5,\"reason\":\"A large datacenter could use a significant amount of water, which worries me since my well ran low last summer.\"},{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"If the datacenter is built, it could bring in more tax revenue for the town, which might help local services.\"},{\"cause\":{\"topic\":\"well_water_level\",\"trend\":\"less\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"If my well runs low and I can't farm, it will affect my income and spending in the Ville.\"},{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"noise_and_traffic\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"The construction and operation of a datacenter could increase noise and traffic, which would disrupt the quiet of my farming life.\"},{\"cause\":{\"topic\":\"well_water_level\",\"trend\":\"less\"},\"effect\":{\"topic\":\"trust_in_company\",\"trend\":\"less\"},\"strength\":3,\"sure\":3,\"reason\":\"If the datacenter negatively impacts my well, it would make me trust the company less.\"}],\"network_confidence\":4}"
+    },
+    "Nora Wadia": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 5,
+          "sure": 5,
+          "reason": "In my experience as a librarian, increased tax revenue could directly lead to better funding for libraries, which are crucial for our community."
+        },
+        {
+          "cause": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "When libraries and public services are well-funded, it can attract more people to the area, benefiting local businesses."
+        },
+        {
+          "cause": {
+            "topic": "permanent_jobs",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "worker_hours",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If the datacenter creates lasting jobs, it could lead to more stable employment for residents, which might increase their working hours."
+        },
+        {
+          "cause": {
+            "topic": "trust_in_company",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "residents_say",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If residents trust the company behind the datacenter, they may feel more empowered to voice their opinions about its impact on our community."
+        },
+        {
+          "cause": {
+            "topic": "noise_and_traffic",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "property_values",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Increased industrial noise and traffic could negatively affect property values, which is a concern for many homeowners in the Ville."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":5,\"sure\":5,\"reason\":\"In my experience as a librarian, increased tax revenue could directly lead to better funding for libraries, which are crucial for our community.\"},{\"cause\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"When libraries and public services are well-funded, it can attract more people to the area, benefiting local businesses.\"},{\"cause\":{\"topic\":\"permanent_jobs\",\"trend\":\"more\"},\"effect\":{\"topic\":\"worker_hours\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"If the datacenter creates lasting jobs, it could lead to more stable employment for residents, which might increase their working hours.\"},{\"cause\":{\"topic\":\"trust_in_company\",\"trend\":\"more\"},\"effect\":{\"topic\":\"residents_say\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"If residents trust the company behind the datacenter, they may feel more empowered to voice their opinions about its impact on our community.\"},{\"cause\":{\"topic\":\"noise_and_traffic\",\"trend\":\"more\"},\"effect\":{\"topic\":\"property_values\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"Increased industrial noise and traffic could negatively affect property values, which is a concern for many homeowners in the Ville.\"}],\"network_confidence\":4}"
+    },
+    "Sofia Alvarez": {
+      "attempts": 1,
+      "error": null,
+      "links": [
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "worker_hours",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If the datacenter brings more jobs to the area, it could help increase my hours at the grocery store."
+        },
+        {
+          "cause": {
+            "topic": "datacenter_built",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "More tax revenue could mean better funding for public services, which might help the community overall."
+        },
+        {
+          "cause": {
+            "topic": "tax_revenue",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "public_services_funding",
+            "trend": "more"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "Increased tax revenue could lead to better funding for libraries and schools, which are important for the community."
+        },
+        {
+          "cause": {
+            "topic": "worker_hours",
+            "trend": "less"
+          },
+          "effect": {
+            "topic": "local_business_sales",
+            "trend": "less"
+          },
+          "strength": 4,
+          "sure": 4,
+          "reason": "If my hours are cut, I have less money to spend at local businesses, which could hurt them."
+        },
+        {
+          "cause": {
+            "topic": "electricity_bills",
+            "trend": "more"
+          },
+          "effect": {
+            "topic": "trust_in_company",
+            "trend": "less"
+          },
+          "strength": 3,
+          "sure": 3,
+          "reason": "If the datacenter increases electricity bills, it might make residents less trusting of the company."
+        }
+      ],
+      "network_confidence": 4,
+      "raw": "{\"links\":[{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"worker_hours\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"If the datacenter brings more jobs to the area, it could help increase my hours at the grocery store.\"},{\"cause\":{\"topic\":\"datacenter_built\",\"trend\":\"more\"},\"effect\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"strength\":3,\"sure\":3,\"reason\":\"More tax revenue could mean better funding for public services, which might help the community overall.\"},{\"cause\":{\"topic\":\"tax_revenue\",\"trend\":\"more\"},\"effect\":{\"topic\":\"public_services_funding\",\"trend\":\"more\"},\"strength\":4,\"sure\":4,\"reason\":\"Increased tax revenue could lead to better funding for libraries and schools, which are important for the community.\"},{\"cause\":{\"topic\":\"worker_hours\",\"trend\":\"less\"},\"effect\":{\"topic\":\"local_business_sales\",\"trend\":\"less\"},\"strength\":4,\"sure\":4,\"reason\":\"If my hours are cut, I have less money to spend at local businesses, which could hurt them.\"},{\"cause\":{\"topic\":\"electricity_bills\",\"trend\":\"more\"},\"effect\":{\"topic\":\"trust_in_company\",\"trend\":\"less\"},\"strength\":3,\"sure\":3,\"reason\":\"If the datacenter increases electricity bills, it might make residents less trusting of the company.\"}],\"network_confidence\":4}"
+    }
+  }
+}

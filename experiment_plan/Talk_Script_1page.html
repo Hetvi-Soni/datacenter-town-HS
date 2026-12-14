@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Talk script</title>
+<style>
+@page{size:Letter;margin:14mm}
+body{font-family:'Segoe UI',Calibri,Arial,sans-serif;font-size:10.5pt;color:#222;line-height:1.35}
+h1{font-size:16pt;color:#1f3a6e;margin:0 0 2px}
+.s{color:#555;font-size:9.5pt;margin-bottom:8px}
+.open{background:#eef2fa;border-left:4px solid #1f3a6e;padding:7px 10px;margin:6px 0 8px}
+table{border-collapse:collapse;width:100%}
+td{vertical-align:top;padding:3px 6px;border-bottom:1px solid #e3e7ee}
+td:first-child{width:22px;font-weight:700;color:#1f3a6e}
+td:nth-child(2){width:120px;font-weight:600}
+.m{color:#555;font-size:9.5pt;margin-top:8px}
+</style></head><body>
+<h1>Datacenter Town: talk script (about 15 to 20 minutes)</h1>
+<div class="s">Say it in your own words. These are the key lines. Slides 12 and 13 are backup.</div>
+<div class="open"><b>Opening (slide 1, 30 seconds):</b> &ldquo;Hi everyone, I&rsquo;m Hetvi, here with Shashank. Our question is simple: can a questionnaire track what AI residents believe as events happen? We built a town of 12 residents, gave four of them a starting belief so we know the right answer, and ran it for five game days with eight events. At 29 saved points we asked every resident the same 24 questions. I&rsquo;ll show what we found, what went wrong, and what we need from you.&rdquo;</div>
+<table>
+<tr><td>2</td><td>Design</td><td>&ldquo;Four residents have a belief we planted, so we have an answer key. First we check the questionnaire finds them on day 0. Only then do we read any change.&rdquo;</td></tr>
+<tr><td>3</td><td>What we ran</td><td>&ldquo;The run is complete: 43,200 steps, 29 checkpoints, all 8 events reached all 12 residents. It cost $7.87 for the clean data, $8.11 with redone steps.&rdquo;</td></tr>
+<tr><td>4</td><td>Seeded beliefs</td><td>&ldquo;Caleb, Nora and Sofia kept their direction at all 29 checkpoints, Daniel at 28. So the events did not change the planted beliefs, and H1 to H3 are not supported.&rdquo;</td></tr>
+<tr><td>5</td><td>All 12 residents</td><td>&ldquo;Here are all 12 residents at all 29 checkpoints. The original 8 have no planted belief, so there is no answer key for them; the grid shows how much their answers moved. Everyone drifts a little, about 2.4 changed answers out of 24 before the first event and 2.6 at the end, so drift happens without events. That is why we need the no-event control.&rdquo;</td></tr>
+<tr><td>6</td><td>Events</td><td>&ldquo;Event windows had 0.66 changes per resident, no-event windows 0.48. The test gives p = 0.15, so we cannot say events matter. That is one run.&rdquo;</td></tr>
+<tr><td>7</td><td>BeliefMiner</td><td>&ldquo;The scoring pipeline works. The credibility scores are provisional, drafted by an AI, not experts. Three teammates reviewing them replaces them, and one command recomputes everything.&rdquo;</td></tr>
+<tr><td>8</td><td>Problems</td><td>&ldquo;We hit several problems. The main one is a crash in the original Stanford code. We added a 5-line fallback and lost no data.&rdquo;</td></tr>
+<tr><td>9</td><td>Mihir + A/B</td><td>&ldquo;Mihir was right: recency is inverted in the code we ran. We tested his fixes from the same checkpoint. They made no measurable difference in that window. It is one window, one replicate, so it does not prove the fix is irrelevant. Run 2 will use his fix.&rdquo;</td></tr>
+<tr><td>10</td><td>Next steps</td><td>&ldquo;Three things: a no-event control, about $1.70; three reviewers for the credibility sheet; and Run 2, about $5. These are estimates.&rdquo;</td></tr>
+<tr><td>11</td><td>Mistake + requests</td><td>&ldquo;Our mistake: we said we would add more variables and did not build them before the run, and we did not flag that risk. Run 1 is a baseline. Our requests: [professor] up to $8 for Run 2 and a no-event control, and which variable groups matter most; [Mihir and the team] one pinned message saying which commit to run on, and a joint review of his changes this week; [three teammates] 15 minutes each on the credibility sheet.&rdquo;</td></tr>
+</table>
+<div class="m"><b>If asked:</b> &ldquo;Not sure, I will check and post the answer in Slack&rdquo; is fine. Numbers are on slide 13. Do not say we did not know Mihir&rsquo;s branch existed. The A/B second checkpoint (step 22,680) is still running, so do not quote it.</div>
+</body></html>
